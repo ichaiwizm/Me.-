@@ -1,0 +1,252 @@
+{
+  "identity": {
+    "firstName": "Ichai",
+    "lastName": "Wizman",
+    "location": "Jerusalem, Israel",
+    "email": "ichaiwizm@gmail.com",
+    "github": "github.com/ichaiwizm",
+    "githubUrl": "https://github.com/ichaiwizm",
+    "linkedinUrl": "https://www.linkedin.com/in/icha%C3%AF-wizman-892478323/",
+    "website": "me.vpsdashboard.space",
+    "websiteUrl": "https://me.vpsdashboard.space",
+    "workAuthorization": "Authorized to work in Israel through Nov 2028, no sponsorship required",
+    "phone": "+33 7 66 00 28 89",
+    "linkedin": "linkedin.com/in/ichaï-wizman-892478323"
+  },
+  "languages": [
+    {
+      "name": "French",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "Fluent"
+    },
+    {
+      "name": "Hebrew",
+      "level": "Basic"
+    }
+  ],
+  "education": [
+    {
+      "id": "webschool",
+      "degree": "Full-Stack Web Development Training",
+      "school": "WebSchool — France",
+      "date": "2019"
+    }
+  ],
+  "experience": [
+    {
+      "id": "phonegs",
+      "title": "Senior Full-Stack Engineer",
+      "company": "PhoneGS — Jerusalem, Israel · Sole engineer",
+      "date": "Nov 2023 — Present",
+      "bullets": {
+        "scope": "Sole engineer on Spotifone, an enterprise VoIP / business phone platform in production with hundreds of business customers — owning architecture, backend, mobile, web, telephony, infrastructure, releases and on-call",
+        "arch": "Designed and operate 11 microservices (Laravel, Node.js) behind a React web application, self-hosted on a Proxmox cluster of 5 hosts and 10 VMs",
+        "telephony": "Integrated Asterisk, FusionPBX and WebRTC for real-time communication workflows sustaining 500+ concurrent calls with sub-100ms P95 signaling latency",
+        "mobile": "Built and shipped the iOS and Android clients in Flutter, published on the App Store and Play Store, including Apple export compliance and ANSSI cryptography declarations",
+        "ownership": "Architected and owned all platform decisions, performance optimization and end-to-end delivery across backend, frontend and infrastructure",
+        "delivery": "Drove product evolution and shipping velocity end-to-end — from architecture and implementation to deployment and on-call",
+        "infra": "Run the entire production stack alone: Proxmox virtualization, Docker, PostgreSQL, Redis, Nginx, release pipeline, monitoring and incident response",
+        "solo": "Took the product from architecture to hundreds of paying business customers with no team, no ops and no QA — every decision, every release, every incident"
+      }
+    },
+    {
+      "id": "freelance-2026",
+      "title": "Independent Software Engineer (in parallel)",
+      "company": "Freelance — Israel & France",
+      "date": "2026",
+      "bullets": {
+        "lync": "Delivered Lync for AIVA Labs solo on a signed $29k contract: an AI-adoption platform for SMBs now holding 2,473 tool guides across 120 tools, with an LLM assistant running per-user quotas and human escalation",
+        "emet": "Built an accounts-payable agent for Emet Expertise on the Pennylane API (€3k): LLM classification across 18 client companies and 2,674 invoices, with a measured benchmark and calibration harness of 10,819 results and human-in-the-loop validation",
+        "dreamforma": "Delivered a CRM module for DreamForma, a training company (€4k), on a production database of 864k companies: argon2id accounts with rotating sessions, in-room QR attendance and live signatures, and an HMAC-signed portal bridge"
+      }
+    },
+    {
+      "id": "freelance-2020",
+      "title": "Full-Stack Developer & Automation Engineer",
+      "company": "Freelance — France",
+      "date": "2020 — 2023",
+      "bullets": {
+        "saas": "Built SaaS platforms and custom web applications from concept to deployment for a range of clients",
+        "scraping": "Developed advanced scraping and workflow automation systems using Playwright and Puppeteer",
+        "apis": "Integrated third-party APIs including payments, CRM, and marketing automation platforms",
+        "backoffice": "Delivered custom back-office systems with dashboards, analytics, and reporting features"
+      }
+    }
+  ],
+  "projectsIntro": "40+ applications running in production on a self-managed VPS.",
+  "projects": [
+    {
+      "id": "cluster",
+      "title": "Cluster — Device-Level LLM Inference Cluster",
+      "date": "2026",
+      "description": "LLM inference spread across personal devices: a NATS/JetStream coordinator tracks each node’s battery, temperature, load and loaded model and routes requests behind a single OpenAI-compatible API. Pull-based protocol so a killed mobile process is a non-event, with a native Android node running llama.cpp through JNI. 42k lines of TypeScript and Kotlin.",
+      "descriptionShort": "Device-level LLM inference cluster: a NATS/JetStream coordinator routing by battery, temperature and load behind one OpenAI-compatible API, with a native Android node running llama.cpp through JNI. 42k lines of TypeScript and Kotlin.",
+      "tech": "TypeScript, Fastify, NATS/JetStream, Kotlin, llama.cpp, Next.js"
+    },
+    {
+      "id": "ariane",
+      "title": "Ariane — Personal Operating System",
+      "date": "2026",
+      "description": "A system kernel of my own: durable event bus on Postgres LISTEN/NOTIFY, a service broker with idempotency, quotas and cost tracing, an isolated extension SDK, encrypted secrets and an operations console. 270 commits across August and September 2026, running in production.",
+      "descriptionShort": "System kernel with a durable Postgres LISTEN/NOTIFY event bus, a service broker with idempotency, quotas and cost tracing, an isolated extension SDK and encrypted secrets. 270 commits, in production.",
+      "tech": "TypeScript, pnpm monorepo, PostgreSQL 18, Drizzle, Docker"
+    },
+    {
+      "id": "futur",
+      "title": "Futur — Probabilistic Forecasting Engine",
+      "date": "2026",
+      "description": "Calibrated binary forecasts produced by a committee of headless Claude agents: six parallel judges under enforced reasoning frames, Brier-weighted median aggregation with extremizing, Platt scaling and a bounded chairman. Public Brier scoring over 117 questions and 693 member forecasts.",
+      "descriptionShort": "Forecasting engine where a committee of headless Claude agents produces calibrated forecasts: six parallel judges, Brier-weighted median with extremizing, Platt scaling, public scoring over 117 questions and 693 member forecasts.",
+      "tech": "Node, headless Claude multi-model, Next.js, PocketBase"
+    },
+    {
+      "id": "chatbot",
+      "title": "Chatbot — Agent-Session Chat Product",
+      "date": "2026",
+      "description": "Chat product built on the Claude Agent SDK where every conversation runs as an isolated agent session: ndjson streaming, interrupt and message-fork, a custom MCP image-generation tool and Deepgram voice input. 4 users, 1,330 real messages.",
+      "descriptionShort": "Chat product on the Claude Agent SDK where each conversation is an isolated agent session: ndjson streaming, interrupt and fork, a custom MCP image tool, Deepgram voice input. 4 users, 1,330 messages.",
+      "tech": "Next.js 16, React 19, Claude Agent SDK, MCP, PocketBase, Deepgram"
+    },
+    {
+      "id": "uxreplay",
+      "title": "uxreplay — Agentic UX Testing",
+      "date": "2026",
+      "description": "An LLM agent replays a user journey in a real browser, detects friction points and produces a structured report plus a video. Next.js dashboard over a Node worker running BullMQ, Playwright and ffmpeg, with a companion CLI. 103k lines across the monorepo.",
+      "descriptionShort": "An LLM agent replays a user journey in a real browser, detects friction and produces a structured report plus a video. Next.js dashboard, Node/BullMQ/Playwright/ffmpeg worker, CLI. 103k lines.",
+      "tech": "Next.js 16, Node 22, BullMQ, Playwright, ffmpeg, Redis, PocketBase"
+    },
+    {
+      "id": "marva",
+      "title": "Marva — Medical Booking Platform, Israel",
+      "date": "2026",
+      "description": "Two-sided appointment platform for private practice in Israel: a Next.js / Astro / PocketBase monorepo with a server-side slot engine unit-tested against double-booking, an OpenAPI contract generating both TypeScript and Kotlin clients, Hebrew RTL by default and Hebcal calendar support. 57k lines.",
+      "descriptionShort": "Two-sided medical booking platform for Israel: Next.js/Astro/PocketBase monorepo, server-side slot engine unit-tested against double-booking, OpenAPI contract generating TS and Kotlin clients, Hebrew RTL, Hebcal. 57k lines.",
+      "tech": "Next.js 16, Astro, PocketBase, Kotlin, OpenAPI, Vitest"
+    },
+    {
+      "id": "moed",
+      "title": "Moed — Jewish Calendar, Three Implementations",
+      "date": "2026",
+      "description": "One calculation rule shared by three clients: a trilingual Next.js PWA, a native iOS SwiftUI app with the NOAA solar algorithm ported to pure Swift and no runtime dependency, and an Android Jetpack Compose app. iOS v1.0 submitted to the App Store; 1,279 of 1,280 zmanim within one minute of Hebcal.",
+      "descriptionShort": "One calculation rule, three clients: trilingual Next.js PWA, native iOS SwiftUI with the NOAA solar algorithm ported to pure Swift, Android Jetpack Compose. iOS v1.0 submitted to the App Store; 1,279/1,280 zmanim within one minute of Hebcal.",
+      "tech": "Next.js 16, Swift/SwiftUI, Kotlin/Jetpack Compose, Fastlane, GitHub Actions"
+    },
+    {
+      "id": "vps-dashboard",
+      "title": "VPS Dashboard — Server Control Plane",
+      "date": "2026",
+      "description": "Monitoring and orchestration for a production server: Docker control through a socket proxy, project creation from 14 templates, reverse-proxy management, scheduled backups and alerting. 121 containers, 92,859 metric points and 430,916 automated monitoring events since January 2026.",
+      "descriptionShort": "Control plane for a production server: Docker through a socket proxy, 14 project templates, reverse-proxy management, scheduled backups, alerting. 121 containers, 92,859 metric points, 430,916 monitoring events since January 2026.",
+      "tech": "Next.js 16, React 19, PocketBase, Docker socket-proxy, recharts, web-push"
+    },
+    {
+      "id": "seo",
+      "title": "SEO Command Center — Autonomous SEO Agent",
+      "date": "2026",
+      "description": "An LLM agent that runs search optimisation for real client sites on its own, with a decision ledger, persistent memory, a daily journal and monitoring. A data.gouv.fr observatory it produced earned the portfolio’s only dofollow .gouv.fr backlink, where eleven conventional articles earned none.",
+      "descriptionShort": "Autonomous LLM agent running SEO for real client sites with a decision ledger and persistent memory. Its data.gouv.fr observatory earned the portfolio’s only dofollow .gouv.fr backlink.",
+      "tech": "Node, LLM agent, decision ledger, monitoring dashboard"
+    },
+    {
+      "id": "showroom",
+      "title": "Showroom + Yad2 Poster — Listing Pipeline",
+      "date": "2026",
+      "description": "End-to-end pipeline for a used-watch reseller: 4K studio visuals generated image-to-image in parallel, then automatic listing on Yad2 by driving a persistent Chrome through Radware anti-bot, with title, description and price prefilled by a model from the photos.",
+      "descriptionShort": "Pipeline for a watch reseller: 4K studio visuals by image-to-image, then automatic Yad2 listing driving a persistent Chrome through Radware anti-bot, with listings prefilled by a model from the photos.",
+      "tech": "Next.js 16, PocketBase, Playwright stealth, Chrome/Xvfb, Claude CLI"
+    },
+    {
+      "id": "finances",
+      "title": "Finances — Personal Finance Copilot",
+      "date": "2026",
+      "description": "Ingests 10,742 real transactions across 80 accounts from Israeli and French banks with zero manual entry, then answers natural-language questions and raises proactive alerts on top of a rules-based categorisation engine.",
+      "descriptionShort": "Ingests 10,742 real transactions across 80 accounts from Israeli and French banks with no manual entry, then answers natural-language questions and raises proactive alerts.",
+      "tech": "Next.js, React, PocketBase, israeli-bank-scrapers, Docker"
+    },
+    {
+      "id": "cc-usage",
+      "title": "cc-usage — Multi-Machine Usage Tracker",
+      "date": "2026",
+      "description": "Usage tracker for Claude Code across machines: a stdlib-only Python agent installed per machine, ingestion, per-account 5-hour and 7-day quotas, a real-time SSE dashboard, and a self-host package distributed as a one-liner for Linux, macOS and Windows.",
+      "descriptionShort": "Multi-machine usage tracker: stdlib-only Python agent, per-account 5-hour and 7-day quotas, real-time SSE dashboard, self-host package distributed as a one-liner for Linux, macOS and Windows.",
+      "tech": "FastAPI, SQLite WAL, React 18, Vite, nginx, Docker"
+    },
+    {
+      "id": "linkedong",
+      "title": "Linkedong — Voice Relational CRM",
+      "date": "2026",
+      "description": "Contacts imported from vCard, one timestamped audio recording per contact, then a pipeline that transcribes with Deepgram, extracts factual and need/offer claims with an LLM, and generates double-opt-in introductions from deterministic filters plus an LLM judge, with no embeddings. 1,096 contacts imported.",
+      "descriptionShort": "Voice-driven relationship CRM: vCard import, one audio recording per contact, Deepgram transcription, LLM claim extraction, and double-opt-in introductions from deterministic filters plus an LLM judge. 1,096 contacts imported.",
+      "tech": "React, Vite, PocketBase, Node, Deepgram, Claude CLI"
+    },
+    {
+      "id": "ai-orchestrator",
+      "title": "AI Orchestrator — Visual Workflow Platform",
+      "date": "2025",
+      "description": "Visual DAG platform for AI workflows: LLM, image and video nodes in a React Flow editor, a typed workflow contract validated by Zod, a run model with an execution inspector, and BullMQ async processing.",
+      "descriptionShort": "Visual DAG platform for AI workflows: LLM, image and video nodes in React Flow, a Zod-validated workflow contract, a run model with an execution inspector, BullMQ async processing.",
+      "tech": "Next.js, React Flow, BullMQ, Redis, Zod, Vitest"
+    },
+    {
+      "id": "ai-gateway",
+      "title": "AI Gateway — Multi-Provider LLM Platform",
+      "date": "2024–2025",
+      "description": "OpenAI-compatible gateway unifying several LLM providers behind one interface, with a per-provider circuit breaker, token fallback on rate limits, SSE streaming and per-model cost tracking.",
+      "descriptionShort": "OpenAI-compatible gateway unifying several LLM providers behind one interface, with per-provider circuit breakers, token fallback on rate limits, SSE streaming and per-model cost tracking.",
+      "tech": "Next.js, TypeScript, PocketBase, Claude Agent SDK, SSE"
+    },
+    {
+      "id": "api-hub",
+      "title": "API Hub — Internal API Gateway",
+      "date": "2026",
+      "description": "Internal gateway for the server’s services: Fastify behind a single API key, auto-generated Swagger documentation and rate limiting.",
+      "descriptionShort": "Internal API gateway: Fastify behind a single API key, auto-generated Swagger documentation, rate limiting.",
+      "tech": "Fastify, TypeScript, PocketBase"
+    },
+    {
+      "id": "wa-router",
+      "title": "WhatsApp Bridge & Router",
+      "date": "2026",
+      "description": "Daemon reading the WhatsApp stream through Baileys, transcribing voice notes with Deepgram, archiving media and routing to Telegram, written to survive any uncaught exception. Runs continuously alongside an HTTP bridge that several other tools consume.",
+      "descriptionShort": "Daemon reading WhatsApp through Baileys, transcribing voice notes with Deepgram and routing to Telegram, written to survive any uncaught exception. In continuous production.",
+      "tech": "Node, Baileys, Deepgram, Telegram API"
+    }
+  ],
+  "skills": {
+    "ai": {
+      "title": "AI Systems",
+      "items": "Multi-agent orchestration, LLM agent DAGs, RAG pipelines, eval & observability, provider abstraction, Claude Agent SDK, OpenAI API, LangChain"
+    },
+    "languages": {
+      "title": "Languages",
+      "items": "TypeScript, JavaScript, Python, PHP, Kotlin, Swift, Dart"
+    },
+    "frontend": {
+      "title": "Frontend",
+      "items": "React, Next.js, Vite, Tailwind CSS"
+    },
+    "mobile": {
+      "title": "Mobile",
+      "items": "Flutter, Kotlin / Jetpack Compose, Swift / SwiftUI, iOS & Android release pipelines, App Store / Play Store"
+    },
+    "backend": {
+      "title": "Backend",
+      "items": "Node.js, Fastify, FastAPI, Laravel, REST APIs, SSE"
+    },
+    "infra": {
+      "title": "Infra & Data",
+      "items": "Docker, Proxmox, PostgreSQL, Redis, NATS / JetStream, BullMQ, PocketBase, Nginx"
+    },
+    "realtime": {
+      "title": "Real-Time & Voice",
+      "items": "WebRTC, SIP, Asterisk, FusionPBX, Deepgram / speech"
+    },
+    "other": {
+      "title": "Other",
+      "items": "Playwright, Stripe, Electron, web scraping"
+    }
+  }
+}

@@ -1,7 +1,3 @@
-/**
- * Expériences professionnelles de Ichai Wizman
- */
-
 export type Experience = {
   id: string;
   company: string;
@@ -10,50 +6,76 @@ export type Experience = {
   startDate: string;
   endDate: string;
   current: boolean;
-  type: "alternance" | "emploi" | "stage" | "benevole" | "freelance";
   description: string;
   responsibilities: string[];
-  technologies?: string[];
+  technologies: string[];
 };
 
 export const EXPERIENCES: Experience[] = [
   {
     id: "phonegs",
     company: "PhoneGS",
-    position: "Ingénieur Logiciel Full-Stack",
-    location: "Jérusalem, Israël",
-    startDate: "2023-01",
+    position: "Software Engineer",
+    location: "Jerusalem, Israel",
+    startDate: "2023",
     endDate: "",
     current: true,
-    type: "emploi",
-    description: "Développement complet d'une application de téléphonie professionnelle (VoIP), pilotée en React/Node, intégrée à Asterisk et FusionPBX. Utilisation quotidienne d'outils IA pour accélérer le développement.",
+    description: "Only engineer on an enterprise VoIP platform, from the real-time layer to the infrastructure it runs on.",
     responsibilities: [
-      "Développement full-stack : UI React, API Node.js, backend PHP/Laravel",
-      "Intégration avancée avec les systèmes téléphoniques : Asterisk, FusionPBX, WebRTC",
-      "Utilisation d'outils IA (Claude, GPT, Cursor) pour accélérer le développement",
-      "Architecture et optimisation des performances",
-      "Automatisation des workflows internes",
-      "Forte autonomie technique et décisions produit",
+      "Only engineer on an enterprise VoIP platform: 11 microservices in React, Node.js and Laravel, self-hosted on a Proxmox cluster",
+      "Built the real-time layer on Asterisk, FusionPBX and WebRTC. It holds 500 concurrent calls at under 100 ms P95 signaling latency.",
+      "Since 2023 I make every architecture decision and run every deployment, across backend, frontend and infrastructure.",
     ],
-    technologies: ["React", "Node.js", "Laravel", "PHP", "Asterisk", "FusionPBX", "MySQL", "Docker", "WebRTC", "Claude Code"],
+    technologies: ["React", "Node.js", "Laravel", "Asterisk", "FusionPBX", "WebRTC", "Proxmox", "Docker"],
+  },
+  {
+    id: "freelance-ai",
+    company: "Freelance — AI Agents & Automation",
+    position: "Independent Software Engineer",
+    location: "Jerusalem, remote (France / UK / US)",
+    startDate: "2023",
+    endDate: "",
+    current: true,
+    description: "AI agents and platforms built for paying clients in three countries.",
+    responsibilities: [
+      "Emet Expertise (accounting firm, France). An agent that codes supplier invoices inside Pennylane. It handles 80 to 90% of them on its own at 95 to 98% accuracy, for less than $1 per 10,000 invoices. Measured against a full year of the firm's real invoices.",
+      "AIVA Tech Labs (UK). Lync, a platform that helps small businesses adopt AI. It profiles the company, names the tools that fit its trade, writes the playbook step by step, and books a vetted adviser for owners who would rather be shown than read. I built both sides, business and adviser.",
+      "Formalyon (professional training, France). Trainer and trainee module on their CRM: attendance sheets, automatic reminders when a sheet goes unsigned, referral tracking.",
+      "Genius Prep (test prep, US). SEO and the lead engine behind it, on a monthly retainer. Every inbound lead is checked automatically: where the traffic came from, the network it came through, whether the phone number is real. The client only calls back real people.",
+    ],
+    technologies: ["Next.js", "TypeScript", "Python", "PocketBase", "Claude Agent SDK", "Playwright"],
   },
   {
     id: "freelance",
     company: "Freelance",
-    position: "Développeur Full-Stack & Automatisation",
+    position: "Full-Stack Developer & Automation Engineer",
     location: "France",
-    startDate: "2020-01",
-    endDate: "2023-01",
+    startDate: "2020",
+    endDate: "2023",
     current: false,
-    type: "freelance",
-    description: "Missions variées en développement web et automatisation pour divers clients. Spécialisation progressive dans les workflows automatisés et le scraping intelligent.",
+    description: "Built SaaS platforms, automation systems, and custom tooling for a range of clients.",
     responsibilities: [
-      "Développement de SaaS et applications web complètes",
-      "Scrapers avancés et automatisations de workflows",
-      "Intégration API et développement de back-offices",
-      "Création de dashboards sur mesure",
-      "Solutions d'automatisation pour entreprises",
+      "Built SaaS products and custom web apps for French clients, from first sketch to production server.",
+      "Wrote scraping and automation systems in Playwright and Puppeteer to replace manual data work.",
+      "Wired in payment, CRM and marketing APIs, and built the back offices that ran on top of them.",
     ],
-    technologies: ["React", "Node.js", "PHP", "Python", "MySQL", "PostgreSQL", "Playwright", "Puppeteer"],
+    technologies: ["React", "Node.js", "Python", "PHP", "PostgreSQL", "Playwright"],
+  },
+];
+
+export const EDUCATION = [
+  {
+    id: "self-taught",
+    institution: "Independent",
+    degree: "Self-taught Software Engineering",
+    location: "",
+    year: "2018–2020",
+  },
+  {
+    id: "webschool",
+    institution: "WebSchool",
+    degree: "Web Development Training — Full-Stack",
+    location: "France",
+    year: "2019",
   },
 ];

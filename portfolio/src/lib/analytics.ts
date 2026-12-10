@@ -6,7 +6,6 @@
 
 import { GA4_CONFIG, getPerformanceRating } from './ga4/config';
 import { ga4Session } from './ga4/session';
-import { trackGA4AsPlausible, initPlausible } from './plausible';
 import type { PageId } from './commands/types';
 import type {
   DeviceType,
@@ -120,9 +119,6 @@ function trackGA4<E extends GA4EventName>(
         window.gtag('event', eventName, params as unknown as Record<string, unknown>);
       }
     }
-
-    // Also send to Plausible (handles its own debug mode)
-    trackGA4AsPlausible(eventName, params as unknown as Record<string, unknown>);
   } catch (error) {
     // Never crash the app for analytics issues
     if (GA4_CONFIG.DEBUG_MODE) {
@@ -146,9 +142,6 @@ export function initGA4(): void {
       console.warn('[GA4] gtag not found. Ensure script is loaded in index.html');
     }
   }
-
-  // Also initialize Plausible
-  initPlausible();
 }
 
 // ============================================================================

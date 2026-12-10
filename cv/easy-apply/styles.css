@@ -1,0 +1,108 @@
+@page {
+  size: A4;
+  margin: 10mm;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #111827;
+  background: #ffffff;
+  line-height: 1.28;
+  font-size: 10pt;
+}
+
+.resume {
+  max-width: 190mm;
+  margin: 0 auto;
+}
+
+.header {
+  border-bottom: 2px solid #111827;
+  padding-bottom: 6px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 22pt;
+  line-height: 1.05;
+}
+
+.role {
+  margin: 3px 0 5px;
+  font-size: 11pt;
+  font-weight: 700;
+}
+
+.contact {
+  margin: 0;
+  font-size: 8.3pt;
+  color: #374151;
+}
+
+section {
+  margin-bottom: 8px;
+}
+
+h2 {
+  margin: 0 0 4px;
+  font-size: 10.5pt;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-bottom: 1px solid #d1d5db;
+  padding-bottom: 2px;
+}
+
+h3 {
+  margin: 0;
+  font-size: 10pt;
+}
+
+p {
+  margin: 0 0 4px;
+}
+
+.skills {
+  margin-top: 2px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: baseline;
+}
+
+.row.compact {
+  align-items: flex-start;
+}
+
+.row span {
+  white-space: nowrap;
+  font-size: 9pt;
+  color: #374151;
+}
+
+.org {
+  font-weight: 700;
+  color: #1f2937;
+  margin: 1px 0 4px;
+}
+
+article {
+  margin-bottom: 6px;
+}
+
+ul {
+  margin: 3px 0 0 16px;
+  padding: 0;
+}
+
+li {
+  margin: 0 0 2px;
+}

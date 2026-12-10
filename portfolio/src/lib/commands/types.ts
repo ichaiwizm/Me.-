@@ -1,6 +1,6 @@
 import type { WindowSpec } from "@/components/windows/WindowManager";
 
-export type PageId = "accueil" | "projets" | "competences" | "a-propos" | "contact";
+export type PageId = "accueil" | "projets" | "competences" | "a-propos" | "contact" | `case-study-${string}`;
 
 // V4: Extended parameters with intelligent CSS generation
 export type DynamicStyleOptions = {

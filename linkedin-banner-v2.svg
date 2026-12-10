@@ -1,0 +1,88 @@
+<svg width="1584" height="396" viewBox="0 0 1584 396" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1584" y2="396" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1020"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0F3D5E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="1020" y1="90" x2="1490" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="line" x1="750" y1="20" x2="1510" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.05"/>
+    </linearGradient>
+    <filter id="blur1" x="730" y="-30" width="900" height="460" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="50"/>
+    </filter>
+    <filter id="blur2" x="860" y="30" width="700" height="360" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1584" height="396" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1584" height="396" fill="#07111B" fill-opacity="0.18"/>
+
+  <g opacity="0.55" filter="url(#blur1)">
+    <ellipse cx="1180" cy="125" rx="220" ry="90" fill="#7DD3FC" fill-opacity="0.18"/>
+    <ellipse cx="1345" cy="285" rx="260" ry="100" fill="#34D399" fill-opacity="0.12"/>
+    <ellipse cx="1450" cy="120" rx="180" ry="80" fill="#A78BFA" fill-opacity="0.13"/>
+  </g>
+
+  <g opacity="0.35" filter="url(#blur2)">
+    <path d="M880 280C960 210 1050 165 1120 180C1190 195 1235 150 1300 135C1365 120 1435 140 1505 95" stroke="url(#accent)" stroke-width="36" stroke-linecap="round"/>
+  </g>
+
+  <g stroke="url(#line)" stroke-width="1.5" opacity="0.9">
+    <path d="M760 312C835 242 915 214 996 223C1081 232 1148 196 1230 169C1320 139 1411 146 1518 102"/>
+    <path d="M805 106C870 131 921 168 986 170C1052 172 1095 142 1171 127C1260 109 1352 128 1518 188"/>
+    <path d="M905 340C978 318 1041 283 1100 286C1165 289 1213 319 1270 316C1360 311 1444 255 1526 215"/>
+  </g>
+
+  <g opacity="0.08" stroke="#D7E6F5" stroke-width="1">
+    <line x1="720" y1="0" x2="720" y2="396"/>
+    <line x1="840" y1="0" x2="840" y2="396"/>
+    <line x1="960" y1="0" x2="960" y2="396"/>
+    <line x1="1080" y1="0" x2="1080" y2="396"/>
+    <line x1="1200" y1="0" x2="1200" y2="396"/>
+    <line x1="1320" y1="0" x2="1320" y2="396"/>
+    <line x1="1440" y1="0" x2="1440" y2="396"/>
+  </g>
+
+  <rect x="790" y="78" width="700" height="238" rx="28" fill="#091522" fill-opacity="0.40" stroke="#7DD3FC" stroke-opacity="0.12"/>
+
+  <text x="835" y="142" fill="#F8FBFF" font-family="DejaVu Sans, Arial, sans-serif" font-size="38" font-weight="700">
+    Ichai Wizman
+  </text>
+  <text x="835" y="186" fill="#E6F0F8" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="1.5px">
+    SOFTWARE ENGINEER  •  AI SYSTEMS
+  </text>
+  <text x="835" y="214" fill="#E6F0F8" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="1.5px">
+    PLATFORM  •  PRODUCT  •  AUTOMATION
+  </text>
+  <text x="835" y="252" fill="#B9CDE0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400">
+    Full-stack • LLM workflows • Docker • Internal tooling • Developer systems
+  </text>
+  <text x="835" y="292" fill="#9DE8D0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="500">
+    Building robust systems across AI, orchestration, infrastructure, and delivery
+  </text>
+
+  <g>
+    <rect x="835" y="312" width="118" height="24" rx="12" fill="#7DD3FC" fill-opacity="0.12" stroke="#7DD3FC" stroke-opacity="0.35"/>
+    <text x="858" y="328" fill="#DDF6FF" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700">TypeScript</text>
+
+    <rect x="965" y="312" width="83" height="24" rx="12" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.35"/>
+    <text x="989" y="328" fill="#EEE8FF" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700">React</text>
+
+    <rect x="1059" y="312" width="93" height="24" rx="12" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.35"/>
+    <text x="1084" y="328" fill="#E7FFF7" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700">Docker</text>
+
+    <rect x="1164" y="312" width="81" height="24" rx="12" fill="#7DD3FC" fill-opacity="0.10" stroke="#7DD3FC" stroke-opacity="0.25"/>
+    <text x="1187" y="328" fill="#DDF6FF" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700">Node.js</text>
+
+    <rect x="1257" y="312" width="70" height="24" rx="12" fill="#A78BFA" fill-opacity="0.10" stroke="#A78BFA" stroke-opacity="0.25"/>
+    <text x="1278" y="328" fill="#EEE8FF" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" font-weight="700">Python</text>
+  </g>
+</svg>

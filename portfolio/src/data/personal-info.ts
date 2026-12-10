@@ -1,41 +1,38 @@
-/**
- * Informations personnelles de Ichai Wizman
- */
-
 export const PERSONAL_INFO = {
   fullName: "Ichai Wizman",
-  title: "Full-Stack Engineer | IA & Automatisation",
-  subtitle: "Ingénieur Logiciel chez PhoneGS",
+  title: "Software Engineer — AI Agents & Automation",
+  subtitle: "AI agents that run in production, and the systems they run on",
 
   contact: {
     email: "ichaiwizm@gmail.com",
     phone: "+33 7 66 00 28 89",
-    location: "Jérusalem, Israël",
+    location: "Jerusalem, Israel",
   },
 
   bio: {
-    short: "Ingénieur Full-Stack spécialisé en IA et automatisation. Père de deux enfants, je construis des solutions qui ont un impact concret. Toujours à la pointe des dernières technologies IA que j'intègre dans chacun de mes projets.",
+    short:
+      "I build AI agents that run in production for clients: an invoice agent for an accounting firm in France, a B2B platform for a company in the UK, a lead engine for a test-prep business in the US.",
 
-    long: `Ingénieur Full-Stack avec plusieurs années d'expérience dans la conception, le développement et le déploiement d'applications complètes. Ma spécialité : l'intégration de l'IA et l'automatisation des workflows pour maximiser l'efficacité et la valeur livrée.
+    long: `I build AI agents that run in production for clients: an invoice agent for an accounting firm in France, a B2B platform for a company in the UK, a lead engine for a test-prep business in the US.
 
-    J'utilise quotidiennement les outils IA les plus avancés — Claude, GPT, Cursor, Gemini — et je partage mes connaissances via un blog technique actif destiné aux développeurs. Cette veille constante me permet d'être toujours à jour sur les meilleures pratiques.
+Since 2023 I am also the only engineer on an enterprise VoIP platform: 11 microservices in React, Node.js and Laravel, a real-time layer on Asterisk, FusionPBX and WebRTC, self-hosted on a Proxmox cluster. Every architecture decision and every deployment is mine.
 
-    Père de deux enfants, j'accorde une importance particulière à l'équilibre entre vie professionnelle et personnelle. Cette stabilité nourrit ma créativité et ma capacité à rester concentré sur les résultats.
+On my own time I am building Ariane, a personal operating system. Twenty-one modules cover my mail, WhatsApp, calendar, contacts, Drive, bank accounts, documents, app stores and my own machines. They expose 256 typed actions, and every one of them goes through a single broker, with each call logged and each access granted per project.
 
-    Mes forces : autonomie complète sur les projets, résolution de problèmes complexes, apprentissage rapide et vision produit. Je suis pragmatique, orienté résultats, et passionné par ce que je fais.`,
+Self-taught, six years.`,
   },
 
-  qualities: [
-    { trait: "Expert IA", icon: "Zap" },
-    { trait: "Père de famille", icon: "Heart" },
-    { trait: "Autonome", icon: "Rocket" },
-    { trait: "Pragmatique", icon: "Target" },
+  proofPoints: [
+    "Invoice agent handling 80 to 90% of a firm's invoices at 95 to 98% accuracy",
+    "500 concurrent calls at under 100 ms P95 signaling latency",
+    "256 typed actions behind one broker, every call logged",
+    "Self-taught, six years, four paying clients in production",
   ],
 
   languages: [
-    { name: "Français", level: "Natif" },
-    { name: "Anglais", level: "Courant" },
-    { name: "Hébreu", level: "Débutant" },
+    { name: "French", level: "Native" },
+    { name: "English", level: "Fluent" },
+    { name: "Hebrew", level: "Beginner" },
   ],
 
   social: {

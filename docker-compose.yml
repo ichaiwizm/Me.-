@@ -1,0 +1,22 @@
+services:
+  me:
+    build: .
+    container_name: me
+    restart: unless-stopped
+    environment:
+      - PORT=80
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
+      - OPENROUTER_MODEL=${OPENROUTER_MODEL:-anthropic/claude-haiku-4.5}
+      - APP_URL=${APP_URL:-https://me.vpsdashboard.space/}
+      - APP_NAME=${APP_NAME:-Me}
+    volumes:
+      # Pages data + renderer: edit JSON and restart the container, no rebuild.
+      - ./for:/app/for
+      # Tailored CVs are produced by another process; resolved at request time.
+      - /root/apps/jobsearch/cv/out:/app/cv-out:ro
+    networks:
+      - proxy
+
+networks:
+  proxy:
+    external: true

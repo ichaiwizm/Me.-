@@ -1,0 +1,1896 @@
+{
+  "_readme": "One entry per company. Add a company = add an object here. Fields: slug, company, role, roleUrl (optional), fit (3 short factual lines), projects (3 ids from profile.json projects), note (optional line under the header). CV served at /for/<slug>/cv.pdf resolves /root/apps/jobsearch/cv/out/<slug>.pdf at request time, falling back to ai-agent-engineer.pdf.",
+  "companies": [
+    {
+      "slug": "lemonade",
+      "company": "Lemonade",
+      "role": "Senior Backend Engineer, GenAI",
+      "roleUrl": "https://jobs.ashbyhq.com/lemonade/884a4cfa-c36f-4a7b-befc-60a674229254",
+      "fit": [
+        "The role is production LLM agents, evals and cost tracking in TypeScript and Node. That is what I ship day to day.",
+        "Sole engineer on an enterprise VoIP platform in production with hundreds of business customers, across Node, Laravel and React.",
+        "Built a multi-agent forecasting engine and an accounts-payable LLM agent with a measured eval harness of 10,819 benchmark results."
+      ],
+      "projects": [
+        "futur",
+        "chatbot",
+        "ai-orchestrator"
+      ]
+    },
+    {
+      "slug": "cymulate",
+      "company": "Cymulate",
+      "role": "AI Full-Stack Engineer",
+      "roleUrl": "https://job-boards.eu.greenhouse.io/cymulate/jobs/4919463101",
+      "fit": [
+        "The role is TypeScript, Node, React, LLM agents, RAG, orchestration and eval tracing. That is my daily stack.",
+        "Sole engineer on an enterprise VoIP platform with hundreds of business customers, owning backend, frontend and infrastructure.",
+        "On the side, a multi-provider LLM gateway, a visual multi-agent workflow engine and eval tooling, all running in production."
+      ],
+      "projects": [
+        "ai-orchestrator",
+        "futur",
+        "chatbot"
+      ]
+    },
+    {
+      "slug": "forter",
+      "company": "Forter",
+      "role": "Senior Full Stack Engineer II, CX Offering",
+      "roleUrl": "https://job-boards.greenhouse.io/forter/jobs/8534195002",
+      "fit": [
+        "The role is Node.js, TypeScript, React and Next with agentic AI owned end to end. That is exactly what I have been shipping.",
+        "Sole engineer on an enterprise VoIP platform in Node and React, in production with hundreds of business customers.",
+        "LLM agent systems in production, including a chat product on the Claude Agent SDK and an eval-calibrated accounts-payable agent for an accounting firm."
+      ],
+      "projects": [
+        "marva",
+        "vps-dashboard",
+        "chatbot"
+      ]
+    },
+    {
+      "slug": "singular",
+      "company": "Singular",
+      "role": "Senior Full-Stack Engineer",
+      "roleUrl": "https://jobs.ashbyhq.com/singular/61048359-29be-42f8-93aa-67641341d79c",
+      "fit": [
+        "The role is building LLM and AI-agent products end to end. That is what I do, on the job and outside it.",
+        "Sole engineer on an enterprise VoIP platform in React, Node and Laravel, with hundreds of business customers.",
+        "A multi-agent workflow engine, a device-level LLM inference cluster and a chat product on the Claude Agent SDK, all in production."
+      ],
+      "projects": [
+        "chatbot",
+        "cluster",
+        "ai-orchestrator"
+      ]
+    },
+    {
+      "slug": "similarweb",
+      "company": "Similarweb",
+      "role": "Senior Full Stack Developer",
+      "roleUrl": "https://job-boards.greenhouse.io/similarweb/jobs/8152630",
+      "fit": [
+        "The role is a Node and TypeScript backend, a React and Vite frontend, and AI-first product work. That is exactly my stack.",
+        "Sole engineer on an enterprise VoIP platform in React, Node and Laravel, with hundreds of business customers.",
+        "40+ applications in production on my own infrastructure, most of them built around LLM agents."
+      ],
+      "projects": [
+        "marva",
+        "vps-dashboard",
+        "chatbot"
+      ]
+    },
+    {
+      "slug": "supabase",
+      "company": "Supabase",
+      "role": "Supalite Engineer",
+      "roleUrl": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113",
+      "fit": [
+        "The role is a TypeScript-native generalist across SQL, CLI tooling and infrastructure. That is the end-to-end ownership I do every day.",
+        "Sole engineer on an enterprise VoIP platform in Node, React, Laravel and Postgres, with hundreds of business customers.",
+        "40+ applications self-hosted on my own Docker and Proxmox infrastructure, including a PocketBase-heavy toolchain."
+      ],
+      "projects": [
+        "ariane",
+        "cluster",
+        "vps-dashboard"
+      ],
+      "note": "Remote from Israel."
+    },
+    {
+      "slug": "railway",
+      "company": "Railway",
+      "role": "Senior Full-Stack Engineer, Product",
+      "roleUrl": "https://jobs.ashbyhq.com/railway/6ddcfe47-6cce-469b-ba6d-4f0e83440c9d",
+      "fit": [
+        "The role is TypeScript, GraphQL APIs, dashboard UI and infrastructure tooling. That is what I have been building.",
+        "I run a control plane for 121 Docker containers with deployment templates, log ingestion and alerting, in Next.js against the Docker API.",
+        "Sole engineer on an enterprise VoIP platform in production with hundreds of business customers."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "ariane",
+        "cluster"
+      ],
+      "note": "Remote from Israel."
+    },
+    {
+      "slug": "payoneer",
+      "company": "Payoneer",
+      "role": "Senior Backend Developer, Node.js",
+      "roleUrl": "https://www.payoneer.com/careers/position/8007296/?gh_jid=8007296",
+      "fit": [
+        "The role has agentic workflows and evaluation frameworks in scope. That is exactly what I have been shipping.",
+        "Node and TypeScript backends as sole engineer on an enterprise VoIP platform with hundreds of business customers.",
+        "LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results."
+      ],
+      "projects": [
+        "futur",
+        "ai-orchestrator",
+        "chatbot"
+      ]
+    },
+    {
+      "slug": "nice",
+      "company": "NICE",
+      "role": "Senior Agentic Systems Engineer",
+      "roleUrl": "https://boards.eu.greenhouse.io/nice/jobs/4923953101?gh_jid=4923953101",
+      "fit": [
+        "The role is MCP, RAG and multi-agent orchestration, built by someone who ships backend and UI alike. That is what I do.",
+        "A visual multi-agent workflow engine, a multi-provider LLM gateway and a chat product on the Claude Agent SDK, all in production.",
+        "Alongside my day job as sole engineer on an enterprise VoIP platform with hundreds of business customers."
+      ],
+      "projects": [
+        "ai-orchestrator",
+        "chatbot",
+        "cluster"
+      ],
+      "note": "Raanana."
+    },
+    {
+      "slug": "augury",
+      "company": "Augury",
+      "role": "Experienced AI Software Engineer",
+      "roleUrl": "https://www.augury.com/careers/8542462002?gh_jid=8542462002",
+      "fit": [
+        "The role is production LLM agents, RAG, tool-calling, eval and observability. That is exactly what I have been shipping.",
+        "A multi-agent workflow engine, an accounts-payable LLM agent with a 10,819-result benchmark harness, and a multi-provider LLM gateway, all in production.",
+        "Alongside my day job as sole engineer on an enterprise VoIP platform with hundreds of business customers."
+      ],
+      "projects": [
+        "futur",
+        "ai-orchestrator",
+        "cluster"
+      ],
+      "note": "Haifa, remote or hybrid."
+    },
+    {
+      "slug": "cyera",
+      "company": "Cyera",
+      "role": "Senior Full Stack Engineer - AI Team",
+      "roleUrl": "https://www.comeet.com/jobs/cyera/17.008/senior-full-stack-engineer---ai-team/BB.A68",
+      "fit": [
+        "The role asks for a full-stack engineer who builds customer-facing LLM agents with the eval pipelines behind them, which is what I do every day.",
+        "I run LLM agents in production with an eval and calibration harness of 10,819 benchmark results, processing 2,674 invoices for 18 client companies.",
+        "I built a visual multi-agent workflow DAG platform on React Flow and BullMQ with Zod contracts and an execution inspector."
+      ],
+      "projects": [
+        "ai-orchestrator",
+        "futur",
+        "chatbot"
+      ]
+    },
+    {
+      "slug": "guardio",
+      "company": "Guardio",
+      "role": "Fullstack Growth Engineer",
+      "roleUrl": "https://www.comeet.com/jobs/guardio/57.000/fullstack-growth-engineer/B8.440",
+      "fit": [
+        "The role asks for a genuinely full-stack engineer who owns features end-to-end, ships fast with AI tools and proves results with data, which matches how I work.",
+        "I run 40+ applications in production on my own self-managed VPS with Docker, PostgreSQL, Redis and Nginx.",
+        "I built an agentic UX testing tool where an LLM agent replays a user journey in a real browser and produces a report plus video, 103k lines of code."
+      ],
+      "projects": [
+        "uxreplay",
+        "showroom",
+        "vps-dashboard"
+      ]
+    },
+    {
+      "slug": "moon-active",
+      "company": "Moon Active",
+      "role": "Full Stack Developer",
+      "roleUrl": "https://jobs.ashbyhq.com/moonactive/9f1eb9b4-17d3-43e3-8d96-ef168ff07c6f",
+      "fit": [
+        "The role asks for a full-stack developer who owns AI-powered applications from ideation to production on TypeScript and microservices, which is exactly my profile.",
+        "I am the sole engineer on Spotifone, a VoIP platform with 11 microservices, 500+ concurrent calls and hundreds of business customers.",
+        "I built a multi-provider LLM gateway with per-provider circuit breakers, token fallback, SSE streaming and per-model cost tracking."
+      ],
+      "projects": [
+        "ai-gateway",
+        "ai-orchestrator",
+        "chatbot"
+      ]
+    },
+    {
+      "slug": "via",
+      "company": "Via",
+      "role": "Front-End Engineer",
+      "roleUrl": "https://job-boards.greenhouse.io/via/jobs/8627735002",
+      "fit": [
+        "The role asks for a high-agency React and TypeScript engineer who owns frontend architecture for a real-time operations center, which is what I build.",
+        "I own the React frontend of Spotifone, a real-time VoIP platform in production with hundreds of business customers and 500+ concurrent calls.",
+        "I built a VPS control plane monitoring 121 containers with 92,859 metric points and 430,916 events."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "ai-orchestrator",
+        "cc-usage"
+      ]
+    },
+    {
+      "slug": "zoominfo",
+      "company": "ZoomInfo",
+      "role": "Senior Software Engineer - IDP",
+      "roleUrl": "https://www.zoominfo.com/careers?gh_jid=8658369002",
+      "fit": [
+        "The role asks for a TypeScript and Node engineer who owns microservices, PostgreSQL and Redis, and integrates LLMs and MCP into production, which matches my stack closely.",
+        "I am the sole engineer on Spotifone, 11 microservices on a Proxmox cluster serving 500+ concurrent calls.",
+        "I built a VPS control plane over Docker with 14 project templates, backups and alerting across 121 containers, and a Claude Agent SDK chat with a custom MCP tool."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "chatbot",
+        "api-hub"
+      ]
+    },
+    {
+      "slug": "apiiro",
+      "company": "Apiiro",
+      "role": "AI Engineer",
+      "roleUrl": "https://job-boards.greenhouse.io/apiiro/jobs/7683988003",
+      "fit": [
+        "The role asks for a backend engineer who ships multi-agent systems to production and owns their evaluation and reliability, which is exactly what I do.",
+        "I run an accounts-payable LLM agent in production with an eval and calibration harness of 10,819 benchmark results across 2,674 invoices.",
+        "I built a forecasting engine as a committee of headless Claude agents with Brier-weighted aggregation and Platt scaling, scored over 117 questions and 693 forecasts."
+      ],
+      "projects": [
+        "futur",
+        "ai-orchestrator",
+        "ai-gateway"
+      ]
+    },
+    {
+      "slug": "jfrog",
+      "company": "JFrog",
+      "role": "GenAI & Competitive Intelligence Engineer",
+      "roleUrl": "https://join.jfrog.com/job/?job=7939091&gh_jid=7939091",
+      "fit": [
+        "The role asks for a builder who owns an LLM, agent, MCP and RAG stack from concept to organization-wide adoption, which matches what I ship.",
+        "I delivered Lync solo on a signed $29k contract, an AI-adoption platform with 2,473 tool guides across 120 tools and an LLM assistant with per-user quotas.",
+        "I built a chat product on the Claude Agent SDK where each conversation is an isolated agent session with a custom MCP tool and voice."
+      ],
+      "projects": [
+        "chatbot",
+        "ai-gateway",
+        "ai-orchestrator"
+      ]
+    },
+    {
+      "slug": "baseten",
+      "company": "Baseten",
+      "role": "Frontend Engineer - Dedicated Inference",
+      "roleUrl": "https://jobs.ashbyhq.com/baseten/3622a1ee-50a9-4c45-af6e-aa12bd5de22f",
+      "fit": [
+        "The role asks for a React and TypeScript engineer with 5+ years of production web apps to build the UI of an AI inference platform, which matches my work.",
+        "I built a device-level LLM inference cluster with a NATS/JetStream coordinator behind one OpenAI-compatible API, 42k lines of TypeScript and Kotlin.",
+        "I built a multi-provider LLM gateway with circuit breakers, token fallback, SSE streaming and per-model cost tracking."
+      ],
+      "projects": [
+        "cluster",
+        "ai-gateway",
+        "vps-dashboard"
+      ]
+    },
+    {
+      "slug": "cato-networks",
+      "company": "Cato Networks",
+      "role": "Agentic AI Engineer - Product Support",
+      "roleUrl": "https://www.catonetworks.com/careers/careers-post/4951235101?gh_jid=4951235101",
+      "fit": [
+        "The role asks for a hands-on engineer who takes agent-based workflows from idea to production with guardrails and monitoring, which is what I ship.",
+        "I run an accounts-payable LLM agent in production on the Pennylane API for 18 client companies and 2,674 invoices, with an eval harness of 10,819 benchmark results.",
+        "I built a visual multi-agent workflow DAG platform on React Flow and BullMQ with Zod contracts and an execution inspector."
+      ],
+      "projects": [
+        "ai-orchestrator",
+        "futur",
+        "chatbot"
+      ]
+    },
+    {
+      "slug": "aidoc",
+      "company": "Aidoc",
+      "role": "Senior Full Stack Engineer",
+      "roleUrl": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/4889904101",
+      "fit": [
+        "The role asks for a senior full-stack engineer who owns features from design through deployment and production support, which is how I have worked for years.",
+        "I am the sole engineer on Spotifone, a VoIP platform with 11 microservices, 500+ concurrent calls and hundreds of business customers, including its Flutter mobile apps on both stores.",
+        "I run 40+ applications in production on my own self-managed VPS with Docker, PostgreSQL, Redis and Nginx."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "finances",
+        "uxreplay"
+      ]
+    },
+    {
+      "slug": "lightrun",
+      "company": "Lightrun",
+      "role": "AI Engineer",
+      "roleUrl": "https://job-boards.eu.greenhouse.io/lightrun/jobs/4767904101",
+      "fit": [
+        "The role asks for an AI engineer who builds LLM-based features on a Python/TS backend and understands observability, which is exactly my daily work.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results.",
+        "I built a VPS control plane with backups and alerting that tracks 121 containers, 92,859 metric points and 430,916 monitoring events."
+      ],
+      "projects": [
+        "ai-gateway",
+        "ai-orchestrator",
+        "vps-dashboard"
+      ]
+    },
+    {
+      "slug": "pentera",
+      "company": "Pentera",
+      "role": "Senior Backend Engineer",
+      "roleUrl": "https://www.comeet.com/jobs/pentera/C5.00D/senior-backend-engineer/2F.074",
+      "fit": [
+        "The role asks for a senior engineer who owns features end-to-end and integrates LLMs and agents where they create real value, which matches how I work.",
+        "I am the sole engineer on Spotifone, an enterprise VoIP platform with hundreds of business customers, 500+ concurrent calls and 11 microservices.",
+        "I ship LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results."
+      ],
+      "projects": [
+        "ai-orchestrator",
+        "chatbot",
+        "uxreplay"
+      ]
+    },
+    {
+      "slug": "nexxen",
+      "company": "Nexxen",
+      "role": "Platform AI Engineer",
+      "roleUrl": "https://jobs.ashbyhq.com/nexxen/2c291707-eb72-439f-881c-ea33a2394e2d",
+      "fit": [
+        "The role asks for production-grade agentic systems, reusable AI platform capabilities and cloud-native operations, which is what I build.",
+        "I built a visual multi-agent workflow DAG platform with React Flow, BullMQ, a Zod contract and an execution inspector.",
+        "I run a multi-provider LLM gateway with per-provider circuit breakers, token fallback, SSE streaming and per-model cost tracking."
+      ],
+      "projects": [
+        "ai-orchestrator",
+        "ai-gateway",
+        "cluster"
+      ]
+    },
+    {
+      "slug": "melio",
+      "company": "Melio",
+      "role": "Senior Full Stack Engineer",
+      "roleUrl": "https://job-boards.greenhouse.io/melio/jobs/7572393003",
+      "fit": [
+        "The role asks for a senior full-stack engineer who owns a product end-to-end in React, Node.js and TypeScript, which is my daily stack.",
+        "I am the sole engineer on Spotifone, an enterprise VoIP platform in production with hundreds of business customers.",
+        "I built an accounts-payable LLM agent on the Pennylane API that processes 2,674 invoices across 18 client companies."
+      ],
+      "projects": [
+        "finances",
+        "api-hub",
+        "chatbot"
+      ]
+    },
+    {
+      "slug": "vercel",
+      "company": "Vercel",
+      "role": "Software Engineer, Backend",
+      "roleUrl": "https://job-boards.greenhouse.io/vercel/jobs/5430088004",
+      "fit": [
+        "The role asks for a backend engineer in TypeScript and Node.js who operates secure, reliable services at scale, which matches my work.",
+        "I built a VPS control plane with Docker via socket proxy, 14 project templates, reverse-proxy management, backups and alerting for 121 containers.",
+        "I run 11 microservices on a Proxmox cluster for an enterprise VoIP platform with 500+ concurrent calls."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "api-hub",
+        "ai-gateway"
+      ]
+    },
+    {
+      "slug": "appsflyer",
+      "company": "AppsFlyer",
+      "role": "Backend Engineer",
+      "roleUrl": "https://careers.appsflyer.com/jobs/position/8636474002?gh_jid=8636474002",
+      "fit": [
+        "The role asks for a backend engineer who owns resilient billing services end-to-end and integrates AI flows, which matches what I ship.",
+        "I run 11 microservices on a Proxmox cluster for an enterprise VoIP platform with hundreds of business customers.",
+        "I built an accounts-payable LLM agent on the Pennylane API handling 2,674 invoices for 18 client companies, with an eval harness of 10,819 benchmark results."
+      ],
+      "projects": [
+        "cc-usage",
+        "finances",
+        "api-hub"
+      ]
+    },
+    {
+      "slug": "axonius",
+      "company": "Axonius",
+      "role": "Principal Full Stack Engineer",
+      "roleUrl": "https://www.axonius.com/company/careers/open-jobs?gh_jid=7699687003",
+      "fit": [
+        "The role asks for a principal full-stack engineer who leads features end-to-end in Python and React and integrates AI into the product, which matches my profile.",
+        "I run 40+ applications in production on my own self-managed VPS with Docker, PostgreSQL and Redis.",
+        "I built a visual multi-agent workflow DAG platform and run LLM agents in production with an eval harness of 10,819 benchmark results."
+      ],
+      "projects": [
+        "ai-orchestrator",
+        "uxreplay",
+        "vps-dashboard"
+      ]
+    },
+    {
+      "slug": "buffer",
+      "company": "Buffer",
+      "role": "Senior Growth Engineer",
+      "roleUrl": "https://jobs.ashbyhq.com/buffer/6ee07995-2738-4cee-b16d-fc8967674346",
+      "fit": [
+        "The role asks for a senior engineer who builds web experiences, interactive tools and the integrations behind them, which is the kind of product I ship solo.",
+        "I delivered Lync for AIVA Labs alone on a signed $29k contract, with 2,473 tool guides across 120 tools and an LLM assistant with per-user quotas.",
+        "I run 40+ applications in production on my own VPS with Docker, PostgreSQL, Redis and Nginx."
+      ],
+      "projects": [
+        "seo",
+        "linkedong",
+        "showroom"
+      ]
+    },
+    {
+      "slug": "canonical",
+      "company": "Canonical",
+      "role": "Web Frontend Engineer - JS, CSS, React, Flutter",
+      "roleUrl": "https://job-boards.greenhouse.io/canonical/jobs/5150422",
+      "fit": [
+        "The role asks for a web engineer fluent in JS, CSS, React and Flutter who cares about REST API design, which matches my daily work.",
+        "I built and shipped the Spotifone iOS and Android clients in Flutter, published on both stores.",
+        "I run 40+ React and Next.js applications in production on my own self-managed VPS."
+      ],
+      "projects": [
+        "moed",
+        "showroom",
+        "vps-dashboard"
+      ]
+    },
+    {
+      "slug": "healthy-io",
+      "company": "Healthy.io",
+      "role": "Senior Developer",
+      "roleUrl": "https://www.comeet.com/jobs/healthy/B4.004/senior-developer/BA.D65",
+      "fit": [
+        "The role asks for a senior backend developer in Node.js with PostgreSQL, messaging systems, microservices and Docker, which is my production stack.",
+        "I am the sole engineer on Spotifone, an enterprise VoIP platform with 11 microservices and 500+ concurrent calls on a Proxmox cluster.",
+        "I built a NATS/JetStream coordinator that routes LLM inference across devices by battery, temperature and load behind one OpenAI-compatible API."
+      ],
+      "projects": [
+        "cluster",
+        "vps-dashboard",
+        "api-hub"
+      ]
+    },
+    {
+      "slug": "infinidat",
+      "company": "Infinidat",
+      "role": "AI System Architect",
+      "roleUrl": "https://www.comeet.com/jobs/infinidat/D6.003/ai-system-architect/9D.078",
+      "fit": [
+        "The role asks for hands-on architecture of on-prem LLM inference, RAG pipelines and an MCP/Skills platform, which is exactly the infrastructure I have been building.",
+        "I built a device-level LLM inference cluster: a NATS/JetStream coordinator routing by battery, temperature and load behind one OpenAI-compatible API, with a native Android node running llama.cpp through JNI, 42k lines of TypeScript and Kotlin.",
+        "I run a multi-provider LLM gateway with per-provider circuit breakers, token fallback, SSE streaming and per-model cost tracking, alongside a VPS control plane managing 121 containers with 430,916 monitoring events."
+      ],
+      "projects": [
+        "cluster",
+        "ai-gateway",
+        "chatbot"
+      ]
+    },
+    {
+      "slug": "remote-com",
+      "company": "Remote.com",
+      "role": "Web Engineer, X",
+      "roleUrl": "https://job-boards.greenhouse.io/xai/jobs/5063930007",
+      "fit": [
+        "The role asks for a fullstack web engineer who owns real-time, high-concurrency features from design to launch, which matches how I have worked for three years.",
+        "I am the sole engineer on Spotifone, an enterprise VoIP platform in production with hundreds of business customers, 500+ concurrent calls and 11 microservices, built with Node.js, React and WebRTC.",
+        "I shipped a chat product on the Claude Agent SDK where each conversation is an isolated agent session, with ndjson streaming, interrupt/fork and Deepgram voice."
+      ],
+      "projects": [
+        "chatbot",
+        "showroom",
+        "uxreplay"
+      ]
+    },
+    {
+      "slug": "yotpo",
+      "company": "Yotpo",
+      "role": "Software Engineer",
+      "roleUrl": "https://www.yotpo.com/careers/gid-6879751?gh_jid=6879751",
+      "fit": [
+        "The role asks for a builder who owns features from idea to production and works AI-native with agentic workflows, which is exactly my daily practice.",
+        "I am the sole engineer on Spotifone, an enterprise VoIP platform in production with hundreds of business customers, owning it from design through monitoring.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results, including an accounts-payable agent processing 2,674 invoices for 18 client companies."
+      ],
+      "projects": [
+        "ai-orchestrator",
+        "uxreplay",
+        "chatbot"
+      ]
+    },
+    {
+      "slug": "pinecone",
+      "company": "Pinecone",
+      "role": "Senior/Staff Software Engineer, Experience",
+      "roleUrl": "https://jobs.ashbyhq.com/pinecone/773e953d-8f53-4313-93b4-35a553bad1cb",
+      "fit": [
+        "The role asks for end-to-end ownership of API, SDK, CLI and web surfaces with agents as first-class users through MCP, which matches what I build every week.",
+        "I shipped a chat product on the Claude Agent SDK where each conversation is an isolated agent session, with ndjson streaming, interrupt/fork and a custom MCP tool.",
+        "I built a multi-provider LLM gateway exposing one OpenAI-compatible API with per-provider circuit breakers, token fallback, SSE streaming and per-model cost tracking."
+      ],
+      "projects": [
+        "ai-gateway",
+        "chatbot",
+        "api-hub"
+      ]
+    },
+    {
+      "slug": "prompt-security",
+      "company": "Prompt Security",
+      "role": "Senior Full Stack AI Engineer (Natural Language Systems)",
+      "roleUrl": "https://jobs.ashbyhq.com/prompt/dec47398-48ef-4788-a601-21b3218f0b25",
+      "fit": [
+        "The role asks for real-time telephony AI and LLM pipelines with high accuracy and monitoring standards, which sits exactly at the intersection of my two specialties.",
+        "I am the sole engineer on Spotifone, an enterprise VoIP platform in production with hundreds of business customers and 500+ concurrent calls on Asterisk, FusionPBX and WebRTC.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results, and a chat product with Deepgram voice on the Claude Agent SDK."
+      ],
+      "projects": [
+        "chatbot",
+        "wa-router",
+        "ai-gateway"
+      ]
+    },
+    {
+      "slug": "sanity",
+      "company": "Sanity",
+      "role": "Senior Software Engineer, AI Growth",
+      "roleUrl": "https://jobs.ashbyhq.com/sanity/371433d5-dc01-43c3-bb82-67ce2902488e",
+      "fit": [
+        "The role asks for advancing an MCP server, shipping agentic developer tools and running evals, which is precisely the work I have been doing in production.",
+        "I shipped a chat product on the Claude Agent SDK where each conversation is an isolated agent session, with ndjson streaming, interrupt/fork and a custom MCP tool.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results, plus a visual multi-agent workflow DAG platform with a Zod contract and execution inspector."
+      ],
+      "projects": [
+        "chatbot",
+        "ai-orchestrator",
+        "futur"
+      ]
+    },
+    {
+      "slug": "gitlab",
+      "company": "GitLab",
+      "role": "Forward Deployed Engineer, AI and Agentic SDLC",
+      "roleUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8517171002",
+      "fit": [
+        "The role asks for hands-on design of agent workflows and context systems, evaluated and optimized alongside real customers, which matches my recent shipped work.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results, including an accounts-payable agent on the Pennylane API for 18 client companies.",
+        "I delivered Lync for AIVA Labs solo on a signed $29k contract, an AI-adoption platform with 2,473 tool guides across 120 tools and an LLM assistant with per-user quotas."
+      ],
+      "projects": [
+        "ai-orchestrator",
+        "futur",
+        "uxreplay"
+      ]
+    },
+    {
+      "slug": "fireblocks",
+      "company": "Fireblocks",
+      "role": "Staff Engineer, AI Platform",
+      "roleUrl": "https://www.fireblocks.com/careers/position?gh_jid=4709484006",
+      "fit": [
+        "The role asks for owning a shared internal AI platform that teams build on securely and at scale, which is the kind of foundation I have already built and run.",
+        "I built a multi-provider LLM gateway exposing one OpenAI-compatible API with per-provider circuit breakers, token fallback, SSE streaming and per-model cost tracking.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results, and a VPS control plane managing 121 containers with 430,916 monitoring events."
+      ],
+      "projects": [
+        "ai-gateway",
+        "ai-orchestrator",
+        "vps-dashboard"
+      ]
+    },
+    {
+      "slug": "taboola",
+      "company": "Taboola",
+      "role": "Experienced Full Stack Engineer",
+      "roleUrl": "https://www.taboola.com/careers/job/8073783?gh_jid=8073783",
+      "fit": [
+        "The role asks for building features end-to-end across backend and client-side code and owning them through production, which is how I have worked for three years.",
+        "I am the sole engineer on Spotifone, an enterprise VoIP platform in production with hundreds of business customers, built with Node.js, Laravel, React and 11 microservices.",
+        "I run 40+ applications in production on my own VPS with Docker, PostgreSQL, Redis and Nginx, and I build agents on top of the Claude Agent SDK daily."
+      ],
+      "projects": [
+        "uxreplay",
+        "vps-dashboard",
+        "showroom"
+      ]
+    },
+    {
+      "slug": "navan",
+      "company": "Navan",
+      "role": "Software Engineer, Frontend",
+      "roleUrl": "https://jobs.ashbyhq.com/ramp/4e64ab86-4e30-403b-b1b9-41dc052570ce",
+      "fit": [
+        "The role asks for a frontend engineer proficient in TypeScript, React and Vite who ships performant, beautiful interfaces at scale, which matches my stack and track record.",
+        "I am the sole engineer on Spotifone, an enterprise VoIP platform in production with hundreds of business customers, with a React web client and Flutter mobile apps on both stores.",
+        "I built an agentic UX testing tool where an LLM agent replays a user journey in a real browser and produces a report plus video, 103k lines on Next.js, BullMQ and Playwright."
+      ],
+      "projects": [
+        "uxreplay",
+        "showroom",
+        "finances"
+      ]
+    },
+    {
+      "slug": "placer-ai",
+      "company": "Placer.ai",
+      "role": "Backend Engineer - Mobile Platform",
+      "roleUrl": "https://placer.ai/company/we-are-hiring/?gh_jid=7853136003",
+      "fit": [
+        "The role asks for end-to-end ownership of backend services that run at high scale and high reliability, which is exactly how I have worked for the last three years.",
+        "I am the sole engineer on Spotifone, an enterprise VoIP platform in production with hundreds of business customers, 500+ concurrent calls and 11 microservices on a Proxmox cluster.",
+        "I built and shipped the Spotifone iOS and Android clients in Flutter, published on both stores, and run 40+ applications on a self-managed VPS with Docker, PostgreSQL and Redis."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "cluster",
+        "api-hub"
+      ]
+    },
+    {
+      "slug": "honeybook",
+      "company": "Honeybook",
+      "role": "Senior Machine Learning Engineer",
+      "roleUrl": "https://jobs.ashbyhq.com/honeybook/59509ad0-ac4d-449c-860a-df5a70340913",
+      "fit": [
+        "The role asks for productionizing LLM systems, from model gateways to agentic workflows, with reliability, observability and cost efficiency, which is the work I do every week.",
+        "I built a multi-provider OpenAI-compatible LLM gateway with per-provider circuit breakers, token fallback, SSE streaming and per-model cost tracking.",
+        "I run an accounts-payable LLM agent in production on the Pennylane API for 18 client companies, backed by an eval and calibration harness of 10,819 benchmark results over 2,674 invoices."
+      ],
+      "projects": [
+        "ai-gateway",
+        "ai-orchestrator",
+        "futur"
+      ]
+    },
+    {
+      "slug": "reco-ai",
+      "company": "Reco AI",
+      "role": "Engineering Team Lead",
+      "roleUrl": "https://www.comeet.com/jobs/reco/3A.00D/engineering-team-lead/1E.450",
+      "fit": [
+        "The role asks for a hands-on technical lead who owns backend systems end-to-end and ships LLM- and agent-based solutions to production at enterprise standards, which matches how I work.",
+        "I built a visual multi-agent workflow DAG platform on React Flow and BullMQ, with a Zod contract layer and an execution inspector for observability.",
+        "I am the sole engineer on Spotifone, an enterprise VoIP platform in production with hundreds of business customers, 500+ concurrent calls and 11 microservices on a Proxmox cluster."
+      ],
+      "projects": [
+        "ai-orchestrator",
+        "ai-gateway",
+        "vps-dashboard"
+      ]
+    },
+    {
+      "slug": "datadog",
+      "company": "Datadog",
+      "role": "Senior AI Engineer: Notebooks",
+      "roleUrl": "https://careers.datadoghq.com/detail/8112183/?gh_jid=8112183",
+      "fit": [
+        "The role asks for product-oriented engineers who combine deterministic capabilities with LLM-powered experiences and own the production services behind them, which is what I build.",
+        "I built a chat product on the Claude Agent SDK where each conversation is an isolated agent session, with ndjson streaming, interrupt and fork, a custom MCP tool and Deepgram voice.",
+        "I built a probabilistic forecasting engine that runs a committee of headless Claude agents with Brier-weighted aggregation and Platt scaling, publicly scored over 117 questions and 693 forecasts."
+      ],
+      "projects": [
+        "chatbot",
+        "futur",
+        "uxreplay"
+      ]
+    },
+    {
+      "slug": "twilio",
+      "company": "Twilio",
+      "role": "Senior/Staff Applied Research Software Engineer",
+      "roleUrl": "https://job-boards.greenhouse.io/twilio/jobs/8007449",
+      "fit": [
+        "The role asks for a hands-on full-stack engineer who prototypes with new technologies and ships them, which is how I have worked as a solo engineer for three years.",
+        "I built a device-level LLM inference cluster: a NATS/JetStream coordinator routing by battery, temperature and load behind one OpenAI-compatible API, with a native Android node running llama.cpp through JNI, 42k lines of TypeScript and Kotlin.",
+        "I am the sole engineer on Spotifone, an enterprise VoIP platform on Asterisk, FusionPBX and WebRTC with hundreds of business customers and 500+ concurrent calls in production."
+      ],
+      "projects": [
+        "cluster",
+        "chatbot",
+        "uxreplay"
+      ]
+    },
+    {
+      "slug": "zafran",
+      "company": "Zafran",
+      "role": "Software Engineer: Data Collection Team",
+      "roleUrl": "https://jobs.ashbyhq.com/zafran-security/684e5591-fcab-4a45-92f1-3348a56b6b8f",
+      "fit": [
+        "The role asks for building and maintaining integrations with third-party systems via APIs while handling large volumes of data reliably, which is work I ship regularly.",
+        "I built an accounts-payable LLM agent on the Pennylane API that serves 18 client companies and has processed 2,674 invoices, with an eval harness of 10,819 benchmark results.",
+        "I built a personal finance copilot that ingests 10,742 real transactions across 80 accounts from Israeli and French banks."
+      ],
+      "projects": [
+        "api-hub",
+        "finances",
+        "wa-router"
+      ]
+    },
+    {
+      "slug": "cylestio",
+      "company": "Cylestio",
+      "role": "Founding Engineer",
+      "fit": [
+        "The role asks for end-to-end full-stack shipping in Python and TypeScript with React and Next.js, backend services and cloud infrastructure: that is my daily work.",
+        "I run 11 microservices alone on a Proxmox cluster of 5 hosts and 10 VMs, with Docker, PostgreSQL, Redis, Nginx, releases, monitoring and on-call.",
+        "On LLM agent systems I shipped Futur, scoring 693 member forecasts over 117 questions, and Ariane, a 270-commit kernel with quotas and cost tracing."
+      ],
+      "projects": [
+        "ariane",
+        "ai-gateway",
+        "futur"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/founding-engineer-at-cylestio-4433629286"
+    },
+    {
+      "slug": "port-io",
+      "company": "Port.io",
+      "role": "Senior Full Stack Engineer",
+      "fit": [
+        "The role asks for React and TypeScript with NodeJS on Postgres and Redis, which is the stack I ship daily across 11 production microservices.",
+        "I built Ariane on a durable Postgres LISTEN/NOTIFY event bus with a service broker handling idempotency, quotas and cost tracing, 270 commits in production.",
+        "My VPS Dashboard control plane runs 121 containers and has recorded 92,859 metric points and 430,916 monitoring events since January 2026."
+      ],
+      "projects": [
+        "ariane",
+        "vps-dashboard",
+        "ai-gateway"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4374997542"
+    },
+    {
+      "slug": "descope",
+      "company": "Descope",
+      "role": "Senior Full Stack Engineer",
+      "fit": [
+        "The role asks for 6+ years full-stack with 3+ years of React and strong frontend architecture, which matches my React and Next.js work since 2020.",
+        "Sole engineer on Spotifone since November 2023: 11 microservices behind a React web app, 500+ concurrent calls, sub-100ms P95 signaling latency.",
+        "I built argon2id accounts with rotating sessions and an HMAC-signed portal bridge for DreamForma, on a production database of 864k companies."
+      ],
+      "projects": [
+        "marva",
+        "ariane",
+        "chatbot"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4429280585"
+    },
+    {
+      "slug": "buildots",
+      "company": "Buildots",
+      "role": "Senior Full Stack Engineer",
+      "fit": [
+        "The role asks for React and TypeScript on the frontend with server-side services and Postgres behind it, which is the stack I ship in production every day.",
+        "Sole engineer on Spotifone since November 2023: 11 microservices, a React web app, and Flutter iOS and Android clients shipped end to end.",
+        "Built uxreplay, 103k lines running Playwright and ffmpeg jobs through BullMQ, and Marva, 57k lines with a server-side slot engine unit-tested against double-booking."
+      ],
+      "projects": [
+        "uxreplay",
+        "marva",
+        "vps-dashboard"
+      ],
+      "roleUrl": "https://il.linkedin.com/jobs/view/senior-full-stack-engineer-at-buildots-4456924886"
+    },
+    {
+      "slug": "reindeer",
+      "company": "Reindeer",
+      "role": "AI Solutions Engineer",
+      "fit": [
+        "The role asks for infrastructure behind autonomous AI agents: I run agent platforms in production, from Docker and PostgreSQL to observability and cost tracing.",
+        "I operate 11 microservices on a Proxmox cluster of 5 hosts and 10 VMs, sustaining 500+ concurrent calls with sub-100ms P95 signaling latency.",
+        "I built a high-throughput document pipeline for Emet Expertise: LLM classification over 2,674 invoices across 18 companies, benchmarked on 10,819 results."
+      ],
+      "projects": [
+        "ariane",
+        "ai-gateway",
+        "vps-dashboard"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/ai-solutions-engineer-at-reindeer-4370514688"
+    },
+    {
+      "slug": "silverfort",
+      "company": "Silverfort",
+      "role": "Full Stack Tech Lead",
+      "fit": [
+        "The role asks for hands-on architecture across Node.js backend and React frontend with end-to-end ownership, which is exactly how I have worked since November 2023.",
+        "I have owned system architecture end to end for three years on Spotifone: 11 microservices, 10 VMs, PostgreSQL, Redis, Nginx, releases and on-call.",
+        "I ship with LLM tooling in real production work, including a Claude Agent SDK chat product and an autonomous SEO agent running live client sites."
+      ],
+      "projects": [
+        "ariane",
+        "vps-dashboard",
+        "ai-gateway"
+      ],
+      "roleUrl": "https://www.silverfort.com/careers/"
+    },
+    {
+      "slug": "empathy",
+      "company": "Empathy",
+      "role": "Senior Full Stack Developer",
+      "fit": [
+        "The role asks for end-to-end ownership across backend services, mobile and web, which is exactly what I do as the sole engineer on a production VoIP platform.",
+        "I designed and operate 11 Laravel and Node.js microservices behind a React application, self-hosted on a Proxmox cluster of 5 hosts and 10 VMs.",
+        "I sustain 500+ concurrent calls with sub-100ms P95 signaling latency, and shipped the iOS and Android Flutter clients to both stores myself."
+      ],
+      "projects": [
+        "marva",
+        "ariane",
+        "uxreplay"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/senior-full-stack-developer-at-empathy-4367938257"
+    },
+    {
+      "slug": "pango",
+      "company": "Pango",
+      "role": "Backend Developer - Core Services",
+      "fit": [
+        "The role asks for Node.js or Python backend work on event-driven services plus AI agentic flows, which is exactly the split of my daily work.",
+        "I designed and operate 11 Laravel and Node.js microservices behind a React app, self-hosted on a Proxmox cluster of 5 hosts and 10 VMs.",
+        "I ship LLM agent systems end to end: an invoice classifier benchmarked across 2,674 invoices and 18 companies with a 10,819-result calibration harness."
+      ],
+      "projects": [
+        "ai-gateway",
+        "ai-orchestrator",
+        "api-hub"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4451123203/"
+    },
+    {
+      "slug": "mobileye",
+      "company": "Mobileye",
+      "role": "Senior Full Stack Developer",
+      "fit": [
+        "The role asks for React and TypeScript frontends over Python FastAPI services, which is the stack behind my cc-usage tracker and its real-time SSE dashboard.",
+        "I built internal platforms for engineers: a VPS control plane running 121 containers, 92,859 metric points and 430,916 monitoring events since January 2026.",
+        "I ship LLM agents in production, from a forecasting committee scored over 117 questions to an invoice agent benchmarked on 10,819 calibration results."
+      ],
+      "projects": [
+        "cc-usage",
+        "vps-dashboard",
+        "ai-orchestrator"
+      ],
+      "roleUrl": "https://il.linkedin.com/jobs/view/senior-full-stack-developer-at-mobileye-4455697794"
+    },
+    {
+      "slug": "traild",
+      "company": "Traild",
+      "role": "Senior Full Stack Engineer - Data & AI",
+      "fit": [
+        "The role asks for end-to-end ownership across agent workflows, finance products and data pipelines, moving between front-end UI and back-end services.",
+        "I shipped an accounts-payable agent for Emet Expertise on the Pennylane API, LLM classification over 2,674 invoices with human-in-the-loop validation.",
+        "Sole engineer on 11 microservices behind a React application in production, with a CRM module delivered on a database of 864k companies."
+      ],
+      "projects": [
+        "ai-orchestrator",
+        "ariane",
+        "ai-gateway"
+      ],
+      "roleUrl": "https://jobs.lever.co/traildsoftware/7e4f89de-7c38-4613-8281"
+    },
+    {
+      "slug": "sola-security",
+      "company": "Sola Security",
+      "role": "Senior Software Developer",
+      "fit": [
+        "The role asks for end-to-end ownership of a secure, scalable web platform in React, TypeScript and Node.js, which is exactly how I have worked since November 2023.",
+        "I run 11 microservices in production alone, from architecture to release pipeline, monitoring and on-call, on Docker, PostgreSQL, Redis and Nginx.",
+        "I build with AI dev tools daily: my VPS Dashboard control plane tracks 121 containers, 92,859 metric points and 430,916 monitoring events."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "ai-gateway",
+        "ariane"
+      ],
+      "roleUrl": "https://il.linkedin.com/jobs/view/senior-software-developer-at-sola-security-4454969388"
+    },
+    {
+      "slug": "maverick-medical-ai",
+      "company": "Maverick Medical AI",
+      "role": "Senior Full Stack Engineer",
+      "fit": [
+        "The role asks for a senior full-stack engineer owning Node.js backends, APIs and frontend end to end, which is exactly how I have worked since November 2023.",
+        "I designed and operate 11 Laravel and Node.js microservices behind a React app, self-hosted on a Proxmox cluster of 5 hosts and 10 VMs.",
+        "I run the entire production stack alone: Docker, PostgreSQL, Redis, Nginx, release pipeline, monitoring and incident response, with no team, no ops and no QA."
+      ],
+      "projects": [
+        "marva",
+        "api-hub",
+        "vps-dashboard"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4448024733/"
+    },
+    {
+      "slug": "palo-alto-networks",
+      "company": "Palo Alto Networks",
+      "role": "Senior Software Engineer - Agentic AI (Cortex)",
+      "fit": [
+        "The role asks for production-grade LLM reliability: I build agentic pipelines against latency, hallucination and determinism limits, not demos.",
+        "Futur runs six parallel Claude judges with Brier-weighted median and Platt scaling, publicly scored over 117 questions and 693 member forecasts.",
+        "AI Gateway unifies several LLM providers behind one OpenAI-compatible interface with per-provider circuit breakers, token fallback and per-model cost tracking."
+      ],
+      "projects": [
+        "futur",
+        "ai-gateway",
+        "ai-orchestrator"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4433925859/"
+    },
+    {
+      "slug": "jurni",
+      "company": "Jurni",
+      "role": "Full Stack Engineer",
+      "fit": [
+        "The role asks for end-to-end ownership across React, Next.js, Node and TypeScript APIs, which is exactly how I have shipped every project I run.",
+        "I run a production stack alone: Proxmox, Docker, PostgreSQL, Redis and Nginx, with 11 microservices, releases, monitoring and incident response on my shoulders.",
+        "My VPS Dashboard control plane handles 121 containers, 92,859 metric points and 430,916 monitoring events since January 2026, all event and usage data at scale."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "ai-gateway",
+        "uxreplay"
+      ],
+      "roleUrl": "https://il.linkedin.com/jobs/view/full-stack-engineer-at-jurni-4457477073"
+    },
+    {
+      "slug": "dialog",
+      "company": "Dialog",
+      "role": "Senior AI Full-Stack Engineer",
+      "fit": [
+        "The role asks for Node, React and TypeScript with agentic AI in production: I ship all three daily, including agent systems embedded in real business logic.",
+        "I delivered Lync for AIVA Labs solo on a signed $29k contract, an AI-adoption platform holding 2,473 tool guides across 120 tools with per-user LLM quotas.",
+        "I built an accounts-payable agent on the Pennylane API classifying 2,674 invoices across 18 companies, calibrated against a 10,819-result benchmark harness."
+      ],
+      "projects": [
+        "ai-gateway",
+        "ai-orchestrator",
+        "futur"
+      ],
+      "roleUrl": "https://il.linkedin.com/jobs/view/full-stack-engineer-at-dialog-4419685507"
+    },
+    {
+      "slug": "nebius",
+      "company": "Nebius",
+      "role": "Senior Backend Engineer",
+      "fit": [
+        "The role asks for fault-tolerant cloud services, managed databases and monitoring: I run that stack alone in production with Docker, PostgreSQL, Redis and Nginx.",
+        "I designed and operate 11 microservices behind a React web app, self-hosted on a Proxmox cluster of 5 hosts and 10 VMs, with releases and on-call on me.",
+        "My VPS Dashboard control plane manages 121 containers and has recorded 92,859 metric points and 430,916 monitoring events since January 2026."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "cluster",
+        "ariane"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/senior-backend-engineer-at-nebius-4438742904"
+    },
+    {
+      "slug": "akamai",
+      "company": "Akamai",
+      "role": "Senior Full-Stack Software Engineer",
+      "fit": [
+        "The role asks for scalable backend systems, load balancing and distributed systems on Linux with PostgreSQL, plus an on-call rotation: that is my daily work.",
+        "I designed and operate 11 Laravel and Node.js microservices behind a React app, self-hosted on Proxmox with Docker, PostgreSQL, Redis and Nginx.",
+        "On Ariane I built a durable Postgres LISTEN/NOTIFY event bus and a service broker with idempotency, quotas, cost tracing and encrypted secrets, over 270 commits."
+      ],
+      "projects": [
+        "ariane",
+        "vps-dashboard",
+        "api-hub"
+      ],
+      "roleUrl": "https://ca.linkedin.com/jobs/view/senior-full-stack-software-engineer-at-akamai-technologies-4437104320"
+    },
+    {
+      "slug": "comda",
+      "company": "COMDA",
+      "role": "Senior Fullstack Developer",
+      "fit": [
+        "The role asks for senior fullstack work across a component framework, a relational database and scalable backend services, which is what I do daily on Spotifone.",
+        "I design and run 11 microservices with PostgreSQL and Redis, self-hosted on a Proxmox cluster of 5 hosts and 10 VMs, including releases and on-call.",
+        "I work across languages and platforms: TypeScript, PHP, Python, Kotlin, Swift and Dart, with iOS and Android clients shipped to the App Store and Play Store."
+      ],
+      "projects": [
+        "ariane",
+        "vps-dashboard",
+        "marva"
+      ],
+      "roleUrl": "https://il.linkedin.com/jobs/view/senior-fullstack-developer-at-comda-4450487709"
+    },
+    {
+      "slug": "doworks-ai",
+      "company": "DoWorks AI",
+      "role": "Senior Full-Stack Engineer, AI Agents",
+      "fit": [
+        "The role centers on designing agents with tools, guardrails and control flow, which is exactly what I build: MCP tool integration, per-user quotas and human escalation.",
+        "I orchestrate multiple agents in parallel in Futur, where six parallel judges produce calibrated forecasts scored over 117 questions and 693 member forecasts.",
+        "I run 11 microservices in production alone across backend, frontend and infrastructure, with TypeScript, PostgreSQL, Docker and a release pipeline I own end to end."
+      ],
+      "projects": [
+        "chatbot",
+        "ai-orchestrator",
+        "ai-gateway"
+      ],
+      "roleUrl": "https://il.linkedin.com/jobs/view/senior-full-stack-engineer-ai-agents-at-doworks-ai-4461802380"
+    },
+    {
+      "slug": "moveo-source",
+      "company": "Moveo Source",
+      "role": "AI Full Stack Engineer",
+      "fit": [
+        "The role asks for TypeScript full-stack work, REST APIs, microservices and AI agent frameworks like LangChain or MCP, which is exactly what I build daily.",
+        "I ship production LLM agent systems: a chat product on the Claude Agent SDK with a custom MCP image tool, and an OpenAI-compatible gateway with per-provider circuit breakers.",
+        "I own features end to end alone, from architecture to on-call, across 11 microservices, a Proxmox cluster of 5 hosts and 10 VMs, Docker, PostgreSQL and Redis."
+      ],
+      "projects": [
+        "ai-gateway",
+        "ai-orchestrator",
+        "chatbot"
+      ],
+      "roleUrl": "https://il.linkedin.com/jobs/view/ai-full-stack-engineer-at-moveo-source-4459743309"
+    },
+    {
+      "slug": "gth-software",
+      "company": "GTH Software",
+      "role": "Full-Stack AI Engineer",
+      "fit": [
+        "The role asks for TypeScript and Node with GenAI integrations: I build agentic systems on the Anthropic SDK and MCP, in production and used daily.",
+        "Sole engineer on Spotifone since November 2023: 11 Laravel and Node microservices, 500+ concurrent calls, sub-100ms P95 signaling latency.",
+        "My forecasting engine Futur runs six parallel LLM judges with Brier-weighted median and Platt scaling, scored over 117 questions and 693 forecasts."
+      ],
+      "projects": [
+        "ai-gateway",
+        "futur",
+        "chatbot"
+      ],
+      "roleUrl": "https://il.linkedin.com/jobs/view/full-stack-ai-engineer-at-gth-software-4460714128"
+    },
+    {
+      "slug": "homelend",
+      "company": "HomeLend",
+      "role": "Senior Fullstack Developer",
+      "fit": [
+        "The role wants end-to-end ownership across TypeScript front ends, Python back ends and complex engines, which is exactly how I have worked since 2023.",
+        "I own 11 Laravel and Node microservices on a Proxmox cluster of 5 hosts and 10 VMs, with PostgreSQL, Redis and Nginx run without ops or QA.",
+        "I ship LLM features in production: an accounts-payable agent classifying 2,674 invoices across 18 companies, benchmarked over 10,819 calibration results."
+      ],
+      "projects": [
+        "ai-orchestrator",
+        "uxreplay",
+        "futur"
+      ],
+      "roleUrl": "https://il.linkedin.com/jobs/view/senior-fullstack-developer-at-homelend-4459536569"
+    },
+    {
+      "slug": "commit-ai",
+      "company": "Commit",
+      "role": "Full Stack Engineer",
+      "fit": [
+        "The role asks for strong TypeScript, Node, modern frontend, architecture and CI/CD ownership, which is exactly how I have shipped production software alone since November 2023.",
+        "I run an entire production stack alone: Proxmox, Docker, PostgreSQL, Redis, Nginx, releases, monitoring and incident response, with no team, no ops and no QA.",
+        "Real-time is my daily work: Asterisk, FusionPBX and WebRTC integrated for 500+ concurrent calls, plus Flutter iOS and Android clients published on both stores."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "uxreplay",
+        "ai-gateway"
+      ],
+      "roleUrl": "https://il.linkedin.com/jobs/view/full-stack-engineer-4462795276"
+    },
+    {
+      "slug": "walter-bacon",
+      "company": "Walter Bacon",
+      "role": "Lead Backend Engineer, Enterprise AI Software Startup",
+      "fit": [
+        "The role wants 7+ years hands-on backend engineering plus deep LLM understanding, and I have shipped both: 11 production microservices and LLM systems.",
+        "I run an OpenAI-compatible LLM gateway with per-provider circuit breakers, token fallback on rate limits, SSE streaming and per-model cost tracking.",
+        "On a $29k contract I delivered Lync solo, an enterprise AI-adoption platform with 2,473 tool guides, per-user quotas and human escalation."
+      ],
+      "projects": [
+        "ai-gateway",
+        "cluster",
+        "futur"
+      ],
+      "roleUrl": "https://il.linkedin.com/jobs/view/lead-backend-engineer-enterprise-ai-software-startup-at-walter-bacon-inc-4456231489"
+    },
+    {
+      "slug": "autofleet",
+      "company": "Autofleet",
+      "role": "Senior Full Stack Developer",
+      "fit": [
+        "The role asks for Node.js and React full stack with REST APIs and PostgreSQL: that is exactly the stack I run in production every day.",
+        "I designed and operate 11 microservices behind a React application, self-hosted on a Proxmox cluster of 5 hosts and 10 VMs, with PostgreSQL, Redis and Nginx.",
+        "I optimize for speed at real load: 500+ concurrent calls with sub-100ms P95 signaling latency, plus release pipeline, monitoring and incident response alone."
+      ],
+      "projects": [
+        "ariane",
+        "ai-gateway",
+        "vps-dashboard"
+      ],
+      "roleUrl": "https://il.linkedin.com/jobs/view/senior-full-stack-developer-at-autofleet-4392402103"
+    },
+    {
+      "slug": "a-security",
+      "company": "A Security",
+      "role": "Senior Software Engineer",
+      "fit": [
+        "The role asks for React plus Node.js or Python, PostgreSQL and Redis, secure APIs and AI models in production: that is my daily stack.",
+        "I designed and operate 11 microservices behind a React application, sustaining 500+ concurrent calls with sub-100ms P95 signaling latency.",
+        "I build security-sensitive dashboards over real data: 121 containers, 92,859 metric points and 430,916 monitoring events since January 2026."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "ai-gateway",
+        "uxreplay"
+      ],
+      "roleUrl": "https://il.linkedin.com/jobs/view/senior-software-engineer-at-a-security-4447370726"
+    },
+    {
+      "slug": "kayhut",
+      "company": "KayHut",
+      "role": "Senior Full-Stack Engineer (AI-Native)",
+      "fit": [
+        "The role asks for AI-native full-stack ownership end to end: I ship LLM agents, RAG pipelines and guardrails into production systems I also deploy and maintain.",
+        "Sole engineer on a production VoIP platform since November 2023: 11 microservices, Proxmox, Docker, PostgreSQL, Redis, releases and on-call, with no ops and no QA.",
+        "I built an accounts-payable LLM agent classifying 2,674 invoices across 18 companies, benchmarked and calibrated over 10,819 results with human-in-the-loop validation."
+      ],
+      "projects": [
+        "ariane",
+        "ai-gateway",
+        "futur"
+      ],
+      "roleUrl": "https://il.linkedin.com/jobs/view/senior-full-stack-engineer-ai-native-at-kayhut-4432219706"
+    },
+    {
+      "slug": "cytoreason",
+      "company": "CytoReason",
+      "role": "Senior Full Stack Developer",
+      "fit": [
+        "The role asks for a senior full stack engineer owning features end-to-end across Node backends and React frontends, which is what I do daily as sole engineer on a production platform.",
+        "I run 11 microservices and the full production stack alone: Docker, PostgreSQL, Redis, Nginx, monitoring and incident response: with no ops and no QA team.",
+        "AI is part of how I build: Ariane is a 270-commit production kernel with a service broker handling idempotency, quotas and cost tracing for LLM calls."
+      ],
+      "projects": [
+        "ariane",
+        "ai-gateway",
+        "ai-orchestrator"
+      ],
+      "roleUrl": "https://il.linkedin.com/jobs/view/senior-full-stack-developer-at-cytoreason-4462817094"
+    },
+    {
+      "slug": "transmit-security",
+      "company": "Transmit Security",
+      "role": "Senior Full Stack Engineer ",
+      "fit": [
+        "The role asks for end-to-end ownership across web, mobile, backend and infrastructure in TypeScript/Node.js and React, which is how I work every day.",
+        "I'm the sole engineer on Spotifone, an enterprise VoIP platform serving hundreds of business customers with 11 microservices on a Proxmox cluster and 500+ concurrent calls.",
+        "I built and shipped the iOS and Android clients in Flutter, published on both stores, and I run 40+ applications in production on my own self-managed VPS."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "ai-gateway",
+        "uxreplay"
+      ],
+      "roleUrl": "https://www.transmitsecurity.com/about/careers/job?gh_jid=7763271002"
+    },
+    {
+      "slug": "cloudinary",
+      "company": "Cloudinary",
+      "role": "Senior AI Solutions Builder",
+      "fit": [
+        "The role asks for end-to-end ownership of agents, copilots and workflow automations that eliminate manual work, which is exactly what I ship.",
+        "My accounts-payable agent on the Pennylane API handles invoices for 18 client companies, backed by an eval and calibration harness of 10,819 benchmark results.",
+        "I built a visual multi-agent workflow DAG platform with a Zod contract and execution inspector, and a forecasting engine of Claude agents scored publicly over 693 forecasts."
+      ],
+      "projects": [
+        "ai-orchestrator",
+        "futur",
+        "chatbot"
+      ],
+      "roleUrl": "https://jobs.lever.co/cloudinary/eeb8770a-82a9-494b-a486-2c6e37226551"
+    },
+    {
+      "slug": "finout",
+      "company": "Finout",
+      "role": "Senior Fullstack Engineer",
+      "fit": [
+        "The role asks for a Node.js and React full-stack engineer building APIs and data pipelines in a fast-paced startup, which matches my daily work.",
+        "I'm the sole engineer on Spotifone, an enterprise VoIP platform in production for hundreds of business customers with 11 microservices and 500+ concurrent calls.",
+        "I built a VPS control plane monitoring 121 containers with 92,859 metric points and 430,916 events, and a finance copilot ingesting 10,742 transactions across 80 accounts."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "finances",
+        "cc-usage"
+      ],
+      "roleUrl": "https://jobs.ashbyhq.com/finout/956668dd-19b4-49f9-ba62-d7b2fd791efe"
+    },
+    {
+      "slug": "snappy",
+      "company": "Snappy",
+      "role": "Senior Full Stack Engineer",
+      "fit": [
+        "The role asks for backend-focused full-stack ownership in Node.js, TypeScript and React over distributed systems with PostgreSQL, which matches my production work.",
+        "I'm the sole engineer on Spotifone, an enterprise VoIP platform with 11 microservices on a Proxmox cluster handling 500+ concurrent calls for hundreds of business customers.",
+        "I built a multi-provider LLM gateway with per-provider circuit breakers, token fallback, SSE streaming and per-model cost tracking, plus a NATS/JetStream inference cluster."
+      ],
+      "projects": [
+        "cluster",
+        "ai-gateway",
+        "ai-orchestrator"
+      ],
+      "roleUrl": "https://jobs.ashbyhq.com/Snappy/c18e68d0-9c2c-4aa8-8bc7-7264849c16eb"
+    },
+    {
+      "slug": "tomorrow-io",
+      "company": "Tomorrow.io",
+      "role": "AI First - Senior Full Stack Engineer",
+      "fit": [
+        "The role asks for an AI-first full-stack engineer who ships from problem to production in TypeScript, React and Node.js without waiting for a spec, which is how I work.",
+        "I delivered Lync for AIVA Labs solo on a signed $29k contract, an AI-adoption platform with 2,473 tool guides across 120 tools and an LLM assistant with per-user quotas.",
+        "I built an agentic UX testing tool where an LLM agent replays a user journey in a real browser and produces a report plus video, 103k lines on Next.js, BullMQ and Playwright."
+      ],
+      "projects": [
+        "uxreplay",
+        "chatbot",
+        "vps-dashboard"
+      ],
+      "roleUrl": "https://boards.greenhouse.io/tomorrow/jobs/7802524003?gh_jid=7802524003"
+    },
+    {
+      "slug": "fullpath",
+      "company": "Fullpath",
+      "role": "Senior Backend Engineer",
+      "roleUrl": "https://www.fullpath.com/careers",
+      "fit": [
+        "The role is senior backend ownership on a customer data platform serving US dealerships. That is the shape of work I do every day.",
+        "Sole engineer on an enterprise VoIP platform in production with hundreds of business customers, across Node, Laravel, React and Postgres.",
+        "I live in Jerusalem, ten minutes from your office, and I can start immediately."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "ariane",
+        "chatbot"
+      ]
+    },
+    {
+      "slug": "freightos",
+      "company": "Freightos",
+      "role": "Senior Software Development Engineer",
+      "roleUrl": "https://www.freightos.com/careers",
+      "fit": [
+        "The role is senior product engineering on a marketplace with real transaction volume. I have shipped that end to end, alone.",
+        "Sole engineer on an enterprise VoIP platform with hundreds of business customers: 11 microservices, Proxmox cluster, releases and on-call.",
+        "I am in Jerusalem, a few minutes from Malha, available immediately."
+      ],
+      "projects": [
+        "ariane",
+        "vps-dashboard",
+        "marva"
+      ]
+    },
+    {
+      "slug": "crossriver",
+      "company": "Cross River",
+      "role": "Staff Software Engineer, Jerusalem",
+      "roleUrl": "https://www.comeet.com/jobs/crossriver/C7.00F",
+      "fit": [
+        "The role is staff-level engineering on payments and lending infrastructure. Correctness under load is what I have been paid for.",
+        "Sole engineer on an enterprise VoIP platform: 500+ concurrent calls, sub-100ms P95 signaling, no ops team and no QA behind me.",
+        "Built an accounts-payable LLM agent for an accounting firm with a calibration harness of 10,819 benchmark results and human validation."
+      ],
+      "projects": [
+        "ariane",
+        "futur",
+        "vps-dashboard"
+      ]
+    },
+    {
+      "slug": "sedric-ai",
+      "company": "Sedric AI",
+      "role": "Senior Backend Software Engineer",
+      "fit": [
+        "Sedric needs a backend engineer who can build and scale the Core data pipeline across Python, Node.js, TypeScript, Docker and message queues, which is the work I do every day.",
+        "I am the sole engineer on Spotifone, an enterprise VoIP platform with hundreds of business customers, 500+ concurrent calls and 11 microservices on a Proxmox cluster.",
+        "I built a device-level LLM inference cluster coordinated over NATS/JetStream behind one OpenAI-compatible API, 42k lines of TypeScript and Kotlin."
+      ],
+      "projects": [
+        "cluster",
+        "vps-dashboard",
+        "ai-gateway"
+      ],
+      "roleUrl": "https://www.comeet.com/jobs/sedric/0A.00F/senior-backend-software-engineer/EC.077"
+    },
+    {
+      "slug": "tipalti",
+      "company": "Tipalti",
+      "role": "Applied AI Scientist",
+      "fit": [
+        "Tipalti wants an Applied AI Scientist who ships production-grade agents for multi-step finance and business workflows, which is exactly what I have been building.",
+        "I run an accounts-payable agent on the Pennylane API in production for 18 client companies and 2,674 invoices, backed by an eval and calibration harness of 10,819 benchmark results.",
+        "I built a probabilistic forecasting engine using a committee of headless Claude agents with Brier-weighted aggregation and Platt scaling, scored publicly over 117 questions and 693 forecasts."
+      ],
+      "projects": [
+        "ai-orchestrator",
+        "futur",
+        "finances"
+      ],
+      "roleUrl": "https://tipalti.com/jobs/?gh_jid=6011644004"
+    },
+    {
+      "slug": "tremor-nexxen",
+      "company": "Tremor / Nexxen",
+      "role": "Platform AI Engineer",
+      "fit": [
+        "Nexxen is building a reusable AI platform with multi-agent workflows, tool orchestration, retrieval and cloud-native deployment, which matches the platform work I ship.",
+        "I built a visual multi-agent workflow DAG platform on React Flow and BullMQ, with a Zod contract and an execution inspector, and a multi-provider LLM gateway with circuit breakers and cost tracking.",
+        "I run 40+ applications and 121 containers on a self-managed Docker control plane with reverse-proxy management, backups, alerting and 430,916 monitoring events."
+      ],
+      "projects": [
+        "ai-orchestrator",
+        "ai-gateway",
+        "cluster"
+      ],
+      "roleUrl": "https://jobs.ashbyhq.com/nexxen/2c291707-eb72-439f-881c-ea33a2394e2d"
+    },
+    {
+      "slug": "bluevine",
+      "company": "Bluevine",
+      "role": "Lead Software Engineer (Potential to Grow into Team Leadership)",
+      "fit": [
+        "Bluevine is looking for a hands-on lead who designs scalable backend services and AI-powered developer tooling, which is the combination I have been shipping solo.",
+        "I am the sole engineer on Spotifone, an enterprise VoIP platform in production with hundreds of business customers, 500+ concurrent calls and 11 microservices on a Proxmox cluster.",
+        "I built an agentic UX testing tool where an LLM agent replays a user journey in a real browser and produces a report plus video, 103k lines on Next.js, BullMQ, Playwright and ffmpeg."
+      ],
+      "projects": [
+        "uxreplay",
+        "ai-orchestrator",
+        "vps-dashboard"
+      ],
+      "roleUrl": "https://job-boards.greenhouse.io/bluevineisrael/jobs/7743128003"
+    },
+    {
+      "slug": "sauce-miami",
+      "company": "Sauce",
+      "role": "Staff Software Engineer",
+      "fit": [
+        "Sauce is hiring a Staff Software Engineer in TypeScript and Python around LLM APIs, agents, evals and vector stores, and opened the same staff req outside the United States.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results, on an accounts-payable agent covering 18 client companies and 2,674 invoices.",
+        "I am the sole engineer on an enterprise VoIP platform in production with hundreds of business customers, 11 microservices and 500+ concurrent calls."
+      ],
+      "projects": [
+        "ariane",
+        "ai-gateway",
+        "ai-orchestrator"
+      ],
+      "roleUrl": "https://jobs.lever.co/Sauce/2fd15a2e-7915-446c-a61e-cd1b5f0d9d51"
+    },
+    {
+      "slug": "hopper-realtime",
+      "company": "Hopper",
+      "role": "Senior Full Stack Engineer, Realtime & Voice",
+      "fit": [
+        "Hopper wants realtime and voice on the CX platform in React and TypeScript, which is the combination I have been shipping solo for three years.",
+        "I own WebRTC, SIP and Asterisk in production at 500+ concurrent calls, with the Flutter iOS and Android clients published on both stores.",
+        "I built a chat product on the Claude Agent SDK with ndjson streaming, interrupt and fork, and Deepgram voice."
+      ],
+      "projects": [
+        "chatbot",
+        "ai-gateway",
+        "vps-dashboard"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4457628696"
+    },
+    {
+      "slug": "arb-interactive",
+      "company": "ARB Interactive",
+      "role": "Fullstack Software Engineer",
+      "fit": [
+        "ARB Interactive is hiring a Fullstack Software Engineer in React, Next.js, TypeScript, Node and AWS out of its Miami headquarters.",
+        "I am the sole engineer on an enterprise VoIP platform in production, owning architecture, backend, mobile, web, telephony and releases.",
+        "I ship LLM agents in production with a measured eval harness of 10,819 benchmark results and a multi-provider LLM gateway."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "ai-gateway",
+        "uxreplay"
+      ],
+      "roleUrl": "https://jobs.ashbyhq.com/arb-interactive/8db4b678-1df4-46e1-8592-10ef67fe4df4"
+    },
+    {
+      "slug": "salt-miami-ai",
+      "company": "Salt",
+      "role": "Artificial Intelligence Engineer, Miami",
+      "fit": [
+        "The Miami AI Engineer brief asks for Python or TypeScript with LLMs, agents, RAG, evals and vector databases.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results.",
+        "I built a probabilistic forecasting engine on a committee of headless agents with Brier-weighted aggregation and Platt scaling, publicly scored over 117 questions and 693 forecasts."
+      ],
+      "projects": [
+        "ariane",
+        "futur",
+        "ai-orchestrator"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4445020816"
+    },
+    {
+      "slug": "maintainx-backend",
+      "company": "MaintainX",
+      "role": "Senior Software Developer, Backend Platform",
+      "fit": [
+        "MaintainX is hiring on the backend platform in Node, TypeScript and GraphQL, which is the core of what I run in production.",
+        "I designed and operate 11 microservices in Node.js and Laravel behind an enterprise VoIP platform serving hundreds of business customers.",
+        "I run a multi-provider LLM gateway with per-provider circuit breakers, token fallback, SSE streaming and per-model cost tracking."
+      ],
+      "projects": [
+        "ai-gateway",
+        "vps-dashboard",
+        "api-hub"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4458646451"
+    },
+    {
+      "slug": "yuno-payments-ai",
+      "company": "Yuno",
+      "role": "Staff AI Engineer, Payments Intelligence",
+      "fit": [
+        "Yuno runs its Staff AI Engineer req on payments data as Europe remote, with English as the working language.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results, on an accounts-payable agent over 2,674 invoices for 18 client companies.",
+        "I built a finance engine ingesting 10,742 real transactions across 80 accounts from Israeli and French banks."
+      ],
+      "projects": [
+        "ariane",
+        "finances",
+        "ai-gateway"
+      ],
+      "roleUrl": "https://jobs.lever.co/yuno/73111f9b-95c9-46f6-a1eb-0e8f2c0196c9"
+    },
+    {
+      "slug": "chenmed-ai",
+      "company": "ChenMed",
+      "role": "Senior AI Software Engineer",
+      "fit": [
+        "The Miami req asks for FastAPI or Node with TypeScript, RAG, LangGraph and Anthropic models.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results, not demos.",
+        "I built a chat product on the Claude Agent SDK where each conversation is an isolated agent session, with streaming, interrupt and fork and a custom MCP tool."
+      ],
+      "projects": [
+        "ariane",
+        "chatbot",
+        "ai-orchestrator"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4405734669"
+    },
+    {
+      "slug": "appnovation-fullstack-python",
+      "company": "Appnovation",
+      "role": "Senior Developer, Fullstack Python",
+      "fit": [
+        "Appnovation is hiring Fullstack Python with FastAPI, React, Next.js, MCP, LLM frameworks and Postgres, and mirrors the req outside the United States.",
+        "I ship exactly that stack in production, alongside 40+ applications on infrastructure I manage myself.",
+        "I delivered a $29k AI-adoption platform solo, with 2,473 tool guides across 120 tools and an LLM assistant with per-user quotas."
+      ],
+      "projects": [
+        "ai-orchestrator",
+        "marva",
+        "vps-dashboard"
+      ],
+      "roleUrl": "https://job-boards.greenhouse.io/appnovation/jobs/8746095002"
+    },
+    {
+      "slug": "hellogov-backend",
+      "company": "HelloGov AI",
+      "role": "Back-End Engineer",
+      "fit": [
+        "HelloGov is hiring a back-end engineer in TypeScript, NestJS, GraphQL, Postgres, Next.js and Twilio Voice.",
+        "I run voice in production on WebRTC, SIP and Asterisk at 500+ concurrent calls, with 11 microservices behind it.",
+        "I ship LLM agents in production with a measured eval harness of 10,819 benchmark results."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "chatbot",
+        "ai-gateway"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4452960603"
+    },
+    {
+      "slug": "moonpay-agents",
+      "company": "MoonPay",
+      "role": "Software Engineer, Agents",
+      "fit": [
+        "MoonPay is building an Agents team, and agent engineering with real evaluation is the work I do daily.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results.",
+        "I built a probabilistic forecasting engine on a committee of headless agents, Brier-weighted aggregation and Platt scaling, publicly scored over 117 questions."
+      ],
+      "projects": [
+        "ariane",
+        "futur",
+        "ai-orchestrator"
+      ],
+      "roleUrl": "https://jobs.lever.co/moonpay/6e864b20-6e5b-4918-b0b5-a7ec5a3e65ca"
+    },
+    {
+      "slug": "kaseya-agentic",
+      "company": "Kaseya",
+      "role": "AI/ML Engineer, Agentic AI Systems",
+      "fit": [
+        "Kaseya is hiring for agentic AI systems and hires that role outside the United States.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results.",
+        "I built a VPS control plane operating 121 containers, 92,859 metric points and 430,916 monitoring events, so device-scale operations tooling is familiar."
+      ],
+      "projects": [
+        "ariane",
+        "vps-dashboard",
+        "ai-orchestrator"
+      ],
+      "roleUrl": "https://www.kaseya.com/careers/jobs/id/6146942004/?gh_jid=6146942004"
+    },
+    {
+      "slug": "nubank-workflow",
+      "company": "Nubank",
+      "role": "Staff Software Engineer, Product Workflow Reinvention",
+      "fit": [
+        "The Product Workflow Reinvention req is about rebuilding internal workflows with LLM agents, on a multi-country posting.",
+        "I run an accounts-payable agent in production across 18 client companies and 2,674 invoices, with 10,819 measured benchmark results behind it.",
+        "I built a visual multi-agent workflow platform on React Flow and BullMQ with a Zod contract and an execution inspector."
+      ],
+      "projects": [
+        "ariane",
+        "ai-orchestrator",
+        "finances"
+      ],
+      "roleUrl": "https://jobs.ashbyhq.com/nubank/cce0d503-c999-48fb-948b-ff3851b2f0a9"
+    },
+    {
+      "slug": "lennar-principal-fullstack",
+      "company": "Lennar",
+      "role": "Principal Full Stack Engineer",
+      "fit": [
+        "The Miami principal role pairs TypeScript, React and Node with LangGraph and LangSmith, which is agent engineering inside a large company.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results.",
+        "I am the sole engineer on an enterprise platform in production, owning architecture, backend, mobile, web and releases end to end."
+      ],
+      "projects": [
+        "ariane",
+        "ai-orchestrator",
+        "uxreplay"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4430995120"
+    },
+    {
+      "slug": "amex-gcs-engineer",
+      "company": "American Express",
+      "role": "Sr Software Engineer II, Global Commercial Services",
+      "fit": [
+        "The Global Commercial Services req spans React, Node, Python and Go, all stacks I ship in production.",
+        "I am the sole engineer on an enterprise VoIP platform with hundreds of business customers and 11 microservices.",
+        "I run a multi-provider LLM gateway with circuit breakers, token fallback and per-model cost tracking."
+      ],
+      "projects": [
+        "ai-gateway",
+        "vps-dashboard",
+        "api-hub"
+      ],
+      "roleUrl": "https://builtin.com/job/sr-software-engineer-ii-global-commercial-services/9581576"
+    },
+    {
+      "slug": "carnival-ecommerce-lead",
+      "company": "Carnival Corporation",
+      "role": "eCommerce Product Engineering Lead",
+      "fit": [
+        "Carnival has run 100+ generative AI pilots with six in production, and evaluation is usually what closes that gap.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results.",
+        "I am the sole engineer on an enterprise platform in production, so I ship and then operate what I ship."
+      ],
+      "projects": [
+        "ariane",
+        "futur",
+        "ai-orchestrator"
+      ],
+      "roleUrl": "https://builtin.com/job/ecommerce-product-engineering-lead/10883705"
+    },
+    {
+      "slug": "opendoor-miami",
+      "company": "Opendoor",
+      "role": "Software Engineer, Miami",
+      "fit": [
+        "Opendoor is hiring engineers in Miami on a consumer real estate platform.",
+        "I am the sole engineer on an enterprise VoIP platform in production, owning architecture, backend, mobile, web and releases.",
+        "I ship LLM agents in production with a measured eval harness of 10,819 benchmark results."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "ariane",
+        "uxreplay"
+      ],
+      "roleUrl": "https://builtin.com/job/software-engineer/9546577"
+    },
+    {
+      "slug": "pelico-fde",
+      "company": "Pelico",
+      "role": "Lead Forward Deployed Engineer, Miami",
+      "fit": [
+        "Pelico needs a lead forward deployed engineer in Miami, client facing and technical at once.",
+        "I am French native and English fluent, and I have run client-facing delivery solo, including a $29k contract delivered end to end.",
+        "I ship LLM agents in production with a measured eval harness of 10,819 benchmark results, plus Python, Postgres and Airflow-shaped data work."
+      ],
+      "projects": [
+        "marva",
+        "ariane",
+        "ai-orchestrator"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4460031547"
+    },
+    {
+      "slug": "autena-founding-ai",
+      "company": "Autena",
+      "role": "Founding AI Engineer",
+      "fit": [
+        "Autena is hiring founding engineers on Anthropic models, Bedrock, Python, LangGraph and ReAct against a legacy supply chain vertical.",
+        "I run LLM agents in production over a legacy accounting API, 18 client companies and 2,674 invoices, with 10,819 measured benchmark results.",
+        "I am used to being the only engineer: I own architecture, backend, frontend, infrastructure and on-call."
+      ],
+      "projects": [
+        "ariane",
+        "ai-orchestrator",
+        "ai-gateway"
+      ],
+      "roleUrl": "https://jobs.ashbyhq.com/autena/98217138-6806-4ee6-a2c1-12344aaaa92b"
+    },
+    {
+      "slug": "tilt-ai-ml",
+      "company": "Tilt (Agora Intelligence)",
+      "role": "Principal AI/ML Engineer",
+      "fit": [
+        "Tilt is hiring principal engineers on agentic AI and RAG over financial data, remote first.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results.",
+        "I built a personal finance engine ingesting 10,742 real transactions across 80 accounts from Israeli and French banks."
+      ],
+      "projects": [
+        "ariane",
+        "finances",
+        "ai-orchestrator"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4461671627"
+    },
+    {
+      "slug": "payabli-principal",
+      "company": "Payabli",
+      "role": "Principal Payments Engineer",
+      "fit": [
+        "Payabli posts its principal and senior backend roles as remote with no country stated.",
+        "I designed and operate 11 microservices behind an enterprise platform serving hundreds of business customers.",
+        "I built a finance engine ingesting 10,742 real transactions across 80 accounts, and an accounts-payable agent over 2,674 invoices."
+      ],
+      "projects": [
+        "finances",
+        "ariane",
+        "api-hub"
+      ],
+      "roleUrl": "https://jobs.ashbyhq.com/payabli/15897dfa-fefa-4c7c-897a-8e4430ea46b3"
+    },
+    {
+      "slug": "cast-ai-llm-inference",
+      "company": "CAST AI",
+      "role": "Senior ML Engineer, LLM Inference Optimization",
+      "fit": [
+        "CAST AI hires LLM inference optimization engineers across Europe, remote, from a Miami headquarters with a Tel Aviv office.",
+        "I built a device-level inference cluster routing by battery, temperature and load behind one OpenAI-compatible API, 42k lines of TypeScript and Kotlin.",
+        "I run a multi-provider LLM gateway with per-provider circuit breakers, token fallback and per-model cost tracking."
+      ],
+      "projects": [
+        "cluster",
+        "ai-gateway",
+        "cc-usage"
+      ],
+      "roleUrl": "https://cast.ai/careers/apply/?gh_jid=4011488009"
+    },
+    {
+      "slug": "deloitte-agentic",
+      "company": "Deloitte",
+      "role": "Software Engineer III, Full-stack with Anthropic Experience, Miami",
+      "fit": [
+        "Deloitte's Miami req names Claude Agent SDK experience explicitly, which is unusual and specific.",
+        "I built a chat product on the Claude Agent SDK where each conversation is an isolated agent session, with streaming, interrupt and fork.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results."
+      ],
+      "projects": [
+        "chatbot",
+        "ariane",
+        "ai-orchestrator"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4464083355"
+    },
+    {
+      "slug": "livekit-fde",
+      "company": "LiveKit",
+      "role": "Forward Deployed Engineer, Miami",
+      "fit": [
+        "LiveKit Agents sits exactly on real-time media plus LLM agents, the two things I have shipped in production.",
+        "I run WebRTC, SIP and Asterisk at 500+ concurrent calls, with the Flutter iOS and Android clients published.",
+        "I ship LLM agents with a measured eval and calibration harness of 10,819 benchmark results."
+      ],
+      "projects": [
+        "chatbot",
+        "ai-gateway",
+        "vps-dashboard"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4457999939"
+    },
+    {
+      "slug": "cotality-principal-python",
+      "company": "Cotality",
+      "role": "Principal Software Engineer (Python)",
+      "fit": [
+        "The Sunrise principal role names Python, FastAPI, FastMCP, vector databases and GraphRAG.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results, and I build custom MCP tools.",
+        "I am the sole engineer on an enterprise platform in production, so principal-level ownership is the normal shape of my work."
+      ],
+      "projects": [
+        "ariane",
+        "chatbot",
+        "ai-orchestrator"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4426144514"
+    },
+    {
+      "slug": "iru-fullstack",
+      "company": "Iru",
+      "role": "Senior Software Engineer, Full Stack, IT Products",
+      "fit": [
+        "The Coral Gables full-stack req lists Python, FastAPI, React, Kafka and AWS.",
+        "I ship that stack daily and operate 40+ applications on infrastructure I manage myself.",
+        "I run LLM agents in production with a measured eval harness of 10,819 benchmark results."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "ai-orchestrator",
+        "api-hub"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4423688995"
+    },
+    {
+      "slug": "worth-ai-platform",
+      "company": "Worth AI",
+      "role": "Senior Software Engineer, Platform & Developer Experience",
+      "fit": [
+        "The platform and developer experience role lists React, TypeScript, Node, Postgres, Kafka, Kubernetes and Redis.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results, on financial data.",
+        "I built a VPS control plane operating 121 containers, 92,859 metric points and 430,916 monitoring events."
+      ],
+      "projects": [
+        "ariane",
+        "vps-dashboard",
+        "finances"
+      ],
+      "roleUrl": "https://builtin.com/job/senior-software-engineer-platform-developer-experience/10842770"
+    },
+    {
+      "slug": "circle-miami",
+      "company": "Circle",
+      "role": "Senior Software Engineer, Miami",
+      "fit": [
+        "Circle advertises day-one PERM sponsorship on its Miami area senior engineering req, which almost no employer in the region does.",
+        "I am the sole engineer on an enterprise payments-adjacent platform in production, 11 microservices, hundreds of business customers.",
+        "I run LLM agents in production with a measured eval harness of 10,819 benchmark results."
+      ],
+      "projects": [
+        "vps-dashboard",
+        "ariane",
+        "finances"
+      ],
+      "roleUrl": "https://www.linkedin.com/jobs/view/4351156757"
+    },
+    {
+      "slug": "agentuity-senior",
+      "company": "Agentuity",
+      "role": "Senior Engineer",
+      "fit": [
+        "Agentuity is a cloud built specifically to run LLM agents, which is the infrastructure I keep rebuilding for myself.",
+        "I built a device-level inference cluster with a NATS and JetStream coordinator behind one OpenAI-compatible API, 42k lines of TypeScript and Kotlin.",
+        "I built a multi-agent workflow DAG platform with a Zod contract, BullMQ execution and an inspector."
+      ],
+      "projects": [
+        "cluster",
+        "ai-orchestrator",
+        "ai-gateway"
+      ],
+      "roleUrl": "https://agentuity.com/careers"
+    },
+    {
+      "slug": "sandra-ai-voice",
+      "company": "Sandra AI",
+      "role": "voice agents",
+      "fit": [
+        "Sandra pairs real telephony with LLM agents, which is the intersection I have been living in.",
+        "I run WebRTC, SIP and Asterisk in production at 500+ concurrent calls, plus Deepgram voice inside an agent product.",
+        "I ship LLM agents with a measured eval and calibration harness of 10,819 benchmark results."
+      ],
+      "projects": [
+        "chatbot",
+        "ai-gateway",
+        "vps-dashboard"
+      ],
+      "roleUrl": "https://www.ycombinator.com/companies/sandra-ai"
+    },
+    {
+      "slug": "outrival-voice",
+      "company": "OutRival",
+      "role": "voice agents",
+      "fit": [
+        "OutRival runs voice agents at millions of conversations a month, which is telephony infrastructure as much as it is AI.",
+        "I operate WebRTC, SIP and Asterisk in production at 500+ concurrent calls.",
+        "I ship LLM agents with a measured eval harness of 10,819 benchmark results and a multi-provider gateway with circuit breakers."
+      ],
+      "projects": [
+        "chatbot",
+        "ai-gateway",
+        "cluster"
+      ],
+      "roleUrl": "https://www.outrival.com/company"
+    },
+    {
+      "slug": "space-ai-python",
+      "company": "SPACE AI",
+      "role": "Python Developer (AI & LLMs)",
+      "fit": [
+        "The Delray Beach role names Neo4j, RAG pipelines, vLLM inference and FastAPI microservices.",
+        "I run LLM agents in production with a measured eval and calibration harness of 10,819 benchmark results.",
+        "I built a device-level inference cluster behind one OpenAI-compatible API, and a multi-provider LLM gateway with cost tracking."
+      ],
+      "projects": [
+        "ariane",
+        "cluster",
+        "ai-gateway"
+      ],
+      "roleUrl": "https://pmspace.ai/careers/python-developer-ai/"
+    },
+    {
+      "slug": "realtime",
+      "company": "",
+      "role": "Full-Stack & Mobile Engineer · Real-Time, WebRTC, Flutter",
+      "fit": [
+        "Real-time is what I run in production: sole engineer on Spotifone, an enterprise VoIP platform with hundreds of business customers, built on WebRTC, Asterisk and FusionPBX, sustaining 500+ concurrent calls with sub-100ms P95 signaling latency.",
+        "Built and shipped its iOS and Android clients in Flutter, on the App Store and Play Store, and I run the whole backend alone: Node, PostgreSQL, Redis, Docker, releases and on-call.",
+        "Used to starting from an empty repository: choosing the architecture, shipping a first version fast, then improving it with real users. French native, fluent English, basic Hebrew, based in Jerusalem, freelancing under my own company."
+      ],
+      "projects": [
+        "moed",
+        "chatbot",
+        "cluster"
+      ]
+    }
+  ]
+}

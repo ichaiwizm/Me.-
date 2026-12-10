@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume - Ichai Wizman | Swiss Style</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>.content { box-sizing: border-box; padding: 7mm 13mm 4mm; } .education-date { white-space: nowrap; }</style>
+</head>
+<body>
+  <div class="cv-container">
+    <div class="content">
+      <!-- Header -->
+      <header class="header">
+        <div class="header-top">
+          <div>
+            <h1>Ichai<br>Wizman</h1>
+            <div class="title">Software Engineer — AI Agents &amp; Automation</div>
+          </div>
+        </div>
+        <p class="bio">I build AI agents that run in production for clients: an invoice agent for an accounting firm in France, a B2B platform for a company in the UK, a lead engine for a test-prep business in the US. On my own time I am building Ariane, a personal operating system that reads my mail, messages, calendar and bank accounts, then decides and acts. Self-taught, six years.</p>
+      </header>
+
+      <!-- Main Content -->
+      <div class="main-content">
+        <!-- Left Column -->
+        <div class="left-column">
+          <!-- Experience -->
+          <section class="section">
+            <div class="section-header">
+              <span class="section-number">01</span>
+              <span class="section-title">Experience</span>
+            </div>
+
+            <div class="experience-item">
+              <div class="experience-header">
+                <span class="experience-title">Software Engineer</span>
+                <span class="experience-date">2023 – Present</span>
+              </div>
+              <div class="experience-company">PhoneGS — Jerusalem, Israel · Sole engineer</div>
+              <ul class="experience-responsibilities">
+                <li>Only engineer on an enterprise VoIP platform: 11 microservices in React, Node.js and Laravel, self-hosted on a Proxmox cluster</li>
+                <li>Built the real-time layer on Asterisk, FusionPBX and WebRTC. It holds 500 concurrent calls at under 100 ms P95 signaling latency.</li>
+                <li>Since 2023 I make every architecture decision and run every deployment, across backend, frontend and infrastructure.</li>
+              </ul>
+            </div>
+
+            <div class="experience-item">
+              <div class="experience-header">
+                <span class="experience-title">Freelance — AI Agents &amp; Automation</span>
+                <span class="experience-date">2023 – Present</span>
+              </div>
+              <div class="experience-company">Independent — Jerusalem, remote (France / UK / US)</div>
+              <ul class="experience-responsibilities">
+                <li><strong>Emet Expertise</strong> (accounting firm, France). An agent that codes supplier invoices inside Pennylane. It handles 80 to 90% of them on its own at 95 to 98% accuracy, for less than $1 per 10,000 invoices. Measured against a full year of the firm's real invoices.</li>
+                <li><strong>AIVA Tech Labs</strong> (UK). <em>Lync</em>, a platform that helps small businesses adopt AI. It profiles the company, names the tools that fit its trade, writes the playbook step by step, and books a vetted adviser for owners who would rather be shown than read. I built both sides, business and adviser.</li>
+                <li><strong>Formalyon</strong> (professional training, France). Trainer and trainee module on their CRM: attendance sheets, automatic reminders when a sheet goes unsigned, referral tracking.</li>
+                <li><strong>Genius Prep</strong> (test prep, US). SEO and the lead engine behind it, on a monthly retainer. Every inbound lead is checked automatically: where the traffic came from, the network it came through, whether the phone number is real. The client only calls back real people.</li>
+              </ul>
+            </div>
+
+            <div class="experience-item">
+              <div class="experience-header">
+                <span class="experience-title">Full-Stack Developer & Automation Engineer</span>
+                <span class="experience-date">2020 – 2023</span>
+              </div>
+              <div class="experience-company">Freelance — France</div>
+              <ul class="experience-responsibilities">
+                <li>Built SaaS products and custom web apps for French clients, from first sketch to production server.</li>
+                <li>Wrote scraping and automation systems in Playwright and Puppeteer to replace manual data work.</li>
+                <li>Wired in payment, CRM and marketing APIs, and built the back offices that ran on top of them.</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- Projects -->
+          <section class="section">
+            <div class="section-header">
+              <span class="section-number">02</span>
+              <span class="section-title">Work</span>
+            </div>
+
+            <div class="project-item">
+              <div class="project-header">
+                <span class="project-title">Ariane — Personal AI Operating System</span>
+                <span class="project-date">2025 – Present</span>
+              </div>
+              <p class="project-description">A system I have been building for months and use every day. Twenty-one modules cover my mail, WhatsApp, calendar, contacts, Drive, bank accounts, documents, app stores and my own machines. They expose <strong>256 typed actions</strong>, and every one of them goes through a single broker. Nothing touches a real account any other way. Each agent session gets its own access, granted per project and per family of capability, at three levels: closed, read, read and send. Every call is logged with its verdict and the reason it passed or was refused. Agents read what arrives, judge it and act on it; routines run unattended. <strong>~1,500 tests</strong>, a conformity suite that refuses to pass unless it runs against a real database, and a static check that no module can bypass the broker.</p>
+              <div class="project-tech">TypeScript, Node.js, PostgreSQL, Drizzle, Docker, Claude Agent SDK</div>
+            </div>
+
+            <div class="project-item">
+              <p class="project-description"><strong>Also built:</strong> <em>Futur</em>, calibrated forecasting on markets, macro and geopolitics by a committee of agents, with a public Brier score. <em>UXReplay</em>, an agent that walks through a product, films what it does and reports where users get stuck. <em>Showroom</em>, 4K studio imagery for second-hand watches.</p>
+            </div>
+
+
+          </section>
+
+        </div>
+
+        <!-- Right Column -->
+        <div class="right-column">
+          <!-- Contact -->
+          <section class="section contact-section">
+            <div class="section-header">
+              <span class="section-number">03</span>
+              <span class="section-title">Contact</span>
+            </div>
+            <div class="contact-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>ichaiwizm@gmail.com</span>
+            </div>
+            <div class="contact-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Jerusalem, Israel</span>
+            </div>
+            <div class="contact-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              <a href="https://github.com/ichaiwizm">github.com/ichaiwizm</a>
+            </div>
+            <div class="contact-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              <a href="https://www.linkedin.com/in/icha%C3%AF-wizman-892478323/">LinkedIn</a>
+            </div>
+          </section>
+
+          <!-- Skills -->
+          <section class="section">
+            <div class="section-header">
+              <span class="section-number">04</span>
+              <span class="section-title">Skills</span>
+            </div>
+            <div class="skill-category">
+              <div class="skill-category-title">AI Systems</div>
+              <div class="skill-list">Multi-agent orchestration, LangGraph-style agent DAGs, LLM eval & observability, RAG pipelines, Provider abstraction</div>
+            </div>
+            <div class="skill-category">
+              <div class="skill-category-title">Languages</div>
+              <div class="skill-list">Python, TypeScript, JavaScript, PHP</div>
+            </div>
+            <div class="skill-category">
+              <div class="skill-category-title">Frontend</div>
+              <div class="skill-list">React, Next.js, Vite, Flutter, Tailwind CSS</div>
+            </div>
+            <div class="skill-category">
+              <div class="skill-category-title">Backend</div>
+              <div class="skill-list">FastAPI, Node.js, Fastify, Laravel, REST APIs, SSE</div>
+            </div>
+            <div class="skill-category">
+              <div class="skill-category-title">Infra & Data</div>
+              <div class="skill-list">Docker, Proxmox, PostgreSQL, Redis, BullMQ, PocketBase, SQLite</div>
+            </div>
+            <div class="skill-category">
+              <div class="skill-category-title">Other</div>
+              <div class="skill-list">Playwright, Electron, WebRTC, VoIP/Asterisk</div>
+            </div>
+          </section>
+
+          <!-- Languages -->
+          <section class="section">
+            <div class="section-header">
+              <span class="section-number">05</span>
+              <span class="section-title">Languages</span>
+            </div>
+            <div class="language-item">
+              <span>French</span>
+              <span class="language-level">Native</span>
+            </div>
+            <div class="language-item">
+              <span>English</span>
+              <span class="language-level">Fluent</span>
+            </div>
+            <div class="language-item">
+              <span>Hebrew</span>
+              <span class="language-level">Beginner</span>
+            </div>
+          </section>
+          <!-- Education -->
+          <section class="section">
+            <div class="section-header">
+              <span class="section-number">06</span>
+              <span class="section-title">Education</span>
+            </div>
+            <div class="education-item">
+              <div>
+                <div class="education-degree">Self-taught Software Engineering</div>
+                <div class="education-school">WebSchool — Full-Stack Web Development, France (2019)</div>
+              </div>
+              <span class="education-date">2018–2020</span>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="footer">
+        <span class="footer-left">Available for software engineering opportunities</span>
+        <span>me.vpsdashboard.space</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

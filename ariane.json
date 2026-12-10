@@ -1,0 +1,25 @@
+{
+  "name": "me",
+  "client": null,
+  "units": [
+    {
+      "kind": "compose",
+      "dir": ".",
+      "file": "docker-compose.yml",
+      "name": "me"
+    }
+  ],
+  "routes": [
+    {
+      "hosts": [
+        "me.vpsdashboard.space"
+      ],
+      "to": "me:80",
+      "paths": [],
+      "https": "allow",
+      "hsts": false
+    }
+  ],
+  "wake": true,
+  "protected": false
+}

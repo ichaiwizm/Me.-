@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>קורות חיים - Ichai Wizman</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Hebrew:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--black:#000;--white:#fff;--red:#ff0000;--gray-100:#f5f5f5;--gray-200:#e5e5e5;--gray-400:#a3a3a3;--gray-600:#525252;--gray-800:#262626;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  @page{size:A4;margin:0;}
+  body{font-family:'IBM Plex Sans Hebrew','IBM Plex Sans','Helvetica Neue',Arial,sans-serif;font-size:8pt;line-height:1.4;color:var(--black);background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact;direction:rtl;}
+  .ltr{direction:ltr;unicode-bidi:embed;}
+  .cv-container{width:210mm;height:297mm;margin:0 auto;background:#fff;position:relative;}
+  .content{padding:9mm 13mm;height:100%;display:flex;flex-direction:column;}
+
+  .header{margin-bottom:4mm;border-bottom:2px solid var(--black);padding-bottom:3mm;}
+  .header-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:3mm;}
+  .header h1{font-size:30pt;font-weight:700;letter-spacing:-.5px;line-height:1;text-transform:uppercase;direction:ltr;}
+  .header-number{font-size:44pt;font-weight:300;color:var(--red);line-height:1;margin-top:-5px;}
+  .header .title{font-size:9.5pt;font-weight:500;color:var(--gray-600);margin-top:2mm;letter-spacing:.5px;}
+  .header .bio{font-size:8pt;color:var(--gray-600);max-width:78%;margin-top:2mm;line-height:1.5;}
+
+  .main-content{display:grid;grid-template-columns:1fr 55mm;gap:8mm;flex:1;}
+  .left-column{display:flex;flex-direction:column;gap:3.5mm;}
+  .right-column{display:flex;flex-direction:column;gap:4mm;border-right:1px solid var(--gray-200);padding-right:6mm;}
+
+  .section-header{display:flex;align-items:baseline;gap:3mm;margin-bottom:3mm;border-bottom:1px solid var(--black);padding-bottom:1mm;}
+  .section-number{font-size:15pt;font-weight:700;color:var(--red);line-height:1;}
+  .section-title{font-size:8.5pt;font-weight:600;letter-spacing:.5px;color:var(--black);}
+
+  .experience-item{margin-bottom:3mm;}
+  .experience-item:last-child{margin-bottom:0;}
+  .experience-header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1mm;}
+  .experience-title{font-size:9pt;font-weight:600;}
+  .experience-date{font-size:7.5pt;font-weight:500;color:var(--red);direction:ltr;}
+  .experience-company{font-size:7.5pt;color:var(--gray-600);margin-bottom:2mm;font-weight:500;}
+  .experience-responsibilities{list-style:none;}
+  .experience-responsibilities li{font-size:7.5pt;color:var(--gray-800);margin-bottom:1mm;padding-right:10px;position:relative;line-height:1.45;}
+  .experience-responsibilities li::before{content:'—';position:absolute;right:0;color:var(--red);font-weight:700;}
+
+  .project-item{margin-bottom:2.5mm;padding-bottom:2.5mm;border-bottom:1px solid var(--gray-200);}
+  .project-item:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0;}
+  .project-header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1mm;gap:4mm;}
+  .project-title{font-size:8.5pt;font-weight:600;}
+  .project-date{font-size:7pt;color:var(--gray-400);direction:ltr;white-space:nowrap;}
+  .project-description{font-size:8pt;color:var(--gray-600);margin-bottom:1.5mm;line-height:1.45;}
+  .project-tech{font-size:7.5pt;color:var(--gray-400);font-weight:500;direction:ltr;text-align:right;}
+
+  .contact-section .section-header{border-bottom:none;padding-bottom:0;}
+  .contact-item{display:flex;align-items:center;gap:3mm;margin-bottom:2.5mm;font-size:8.5pt;}
+  .contact-item svg{width:14px;height:14px;stroke:var(--red);flex-shrink:0;}
+  .contact-item a,.contact-item span{color:var(--gray-800);text-decoration:none;direction:ltr;}
+
+  .skill-category{margin-bottom:3mm;}
+  .skill-category:last-child{margin-bottom:0;}
+  .skill-category-title{font-size:8pt;font-weight:600;letter-spacing:.3px;color:var(--black);margin-bottom:1.5mm;display:flex;align-items:center;gap:2mm;}
+  .skill-category-title::before{content:'';width:8px;height:8px;background:var(--red);flex-shrink:0;}
+  .skill-list{font-size:8pt;color:var(--gray-600);padding-right:14px;line-height:1.55;}
+
+  .language-item{display:flex;justify-content:space-between;align-items:center;font-size:8.5pt;margin-bottom:2mm;padding-bottom:2mm;border-bottom:1px solid var(--gray-100);}
+  .language-item:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0;}
+  .language-level{font-size:8pt;color:var(--gray-400);letter-spacing:.3px;}
+
+  .education-item{display:flex;justify-content:space-between;align-items:flex-start;}
+  .education-degree{font-size:9pt;font-weight:600;margin-bottom:1mm;}
+  .education-school{font-size:8pt;color:var(--gray-600);}
+  .education-date{font-size:9pt;color:var(--red);font-weight:500;direction:ltr;}
+
+  .footer{margin-top:auto;padding-top:3mm;border-top:1px solid var(--gray-200);display:flex;justify-content:space-between;align-items:center;font-size:7pt;color:var(--gray-400);letter-spacing:.3px;}
+  .footer-left{display:flex;align-items:center;gap:2mm;}
+  .footer-left::before{content:'';width:6px;height:6px;background:var(--red);}
+  @media screen{body{background:var(--gray-100);padding:20px 0;}.cv-container{box-shadow:0 4px 20px rgba(0,0,0,.1);}}
+</style>
+</head>
+<body>
+  <div class="cv-container">
+    <div class="content">
+      <header class="header">
+        <div class="header-top">
+          <div>
+            <h1>Ichai<br>Wizman</h1>
+            <div class="title">מהנדס תוכנה · מיישם AI — מערכות, פלטפורמה ומוצר</div>
+          </div>
+          <div class="header-number">01</div>
+        </div>
+        <p class="bio">בונה מערכות AI בסביבת פרודקשן — אורקסטרציה מרובת-סוכנים, מנועי workflow, שערי LLM מרובי-ספקים, וכלי הערכה (eval) ו-observability ששומרים על אמינותן מול משתמשים אמיתיים. מהנדס בעל חשיבה מוצרית, אוטונומיה גבוהה וגישה פרגמטית ליישום מקצה-לקצה של פתרונות AI — מזיהוי הצורך העסקי, דרך פיתוח והטמעה, ועד להדרכת המשתמשים.</p>
+      </header>
+
+      <div class="main-content">
+        <div class="left-column">
+          <section class="section">
+            <div class="section-header"><span class="section-number">01</span><span class="section-title">ניסיון תעסוקתי</span></div>
+
+            <div class="experience-item">
+              <div class="experience-header"><span class="experience-title">מהנדס תוכנה</span><span class="experience-date">2023 — היום</span></div>
+              <div class="experience-company">PhoneGS — ירושלים, ישראל · מהנדס יחיד</div>
+              <ul class="experience-responsibilities">
+                <li>מהנדס יחיד בפלטפורמת VoIP ארגונית המורכבת מ-11 מיקרו-שירותים (React, Node.js, Laravel), self-hosted על אשכול Proxmox</li>
+                <li>שילוב Asterisk, FusionPBX ו-WebRTC לתהליכי תקשורת בזמן אמת, עמידה ב-500+ שיחות במקביל עם השהיית signaling של פחות מ-100ms (P95)</li>
+                <li>אחריות מלאה על כל החלטות הארכיטקטורה, אופטימיזציית ביצועים ואספקה מקצה-לקצה — backend, frontend ותשתית</li>
+                <li>הובלת התפתחות המוצר ומהירות האספקה מקצה-לקצה — מארכיטקטורה ומימוש ועד פריסה ותורנות</li>
+              </ul>
+            </div>
+
+            <div class="experience-item">
+              <div class="experience-header"><span class="experience-title">מפתח Full-Stack ומהנדס אוטומציה</span><span class="experience-date">2020 — 2023</span></div>
+              <div class="experience-company">פרילנס — צרפת</div>
+              <ul class="experience-responsibilities">
+                <li>בניית פלטפורמות SaaS ואפליקציות web מותאמות אישית, מקונספט ועד פריסה, למגוון לקוחות</li>
+                <li>פיתוח מערכות scraping ואוטומציית workflow מתקדמות באמצעות Playwright ו-Puppeteer</li>
+                <li>אינטגרציה עם APIs חיצוניים כולל תשלומים, CRM ופלטפורמות marketing automation</li>
+                <li>אספקת מערכות back-office עם דשבורדים, אנליטיקה ודוחות</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="section">
+            <div class="section-header"><span class="section-number">02</span><span class="section-title">פרויקטים נבחרים</span></div>
+
+            <div class="project-item">
+              <div class="project-header"><span class="project-title">AI Gateway — פלטפורמת LLM מרובת-ספקים</span><span class="project-date">2024–2025</span></div>
+              <p class="project-description">שער LLM תואם-OpenAI המתזמר 4 ספקים עם circuit breakers ו-fallback אוטומטי, אורקסטרציית קידוד מרובת-סוכנים (Claude Agent SDK), pipelines של סוכני deep-research (חיפוש ואימות במקביל), eval ו-observability לכל בקשה, ומעקב עלויות לכל מודל.</p>
+              <div class="project-tech">Next.js, TypeScript, Python, PocketBase, Claude Agent SDK, SSE</div>
+            </div>
+
+            <div class="project-item">
+              <div class="project-header"><span class="project-title">AI Orchestrator — מנוע Workflow</span><span class="project-date">2025</span></div>
+              <p class="project-description">מנוע workflow מרובה-סוכנים — עורך DAG ויזואלי ל-pipelines של סוכני AI (בסגנון LangGraph) עם 6 סוגי nodes, הרצה טופולוגית, עיבוד אסינכרוני (BullMQ/Redis), גרסאות immutable, snapshots של קלט/פלט לכל node ל-eval ו-debug, ו-HTTP callbacks לאינטגרציות חיצוניות.</p>
+              <div class="project-tech">Next.js, React Flow, BullMQ, Redis, PocketBase, Zod</div>
+            </div>
+
+            <div class="project-item">
+              <div class="project-header"><span class="project-title">VPS Dashboard — Control Plane לשרתים</span><span class="project-date">2024–2025</span></div>
+              <p class="project-description">Control plane לניהול 45+ קונטיינרים של Docker עם תבניות פריסה, SSL אוטומטי, תהליכי CI/CD, הגנת משאבים, לוגים מרכזיים, התראות push וייצוא VPS מלא למיגרציה.</p>
+              <div class="project-tech">Next.js, Docker API, PocketBase, Recharts, web-push</div>
+            </div>
+
+            <div class="project-item">
+              <div class="project-header"><span class="project-title">API Hub — שכבת API אחודה</span><span class="project-date">2025</span></div>
+              <p class="project-description">reverse proxy מבוסס Fastify המרכז כ-120 routes על פני 6 שירותים, עם propagation של הרשאות בין שירותים, מעבר SSE, rate limiting ותיעוד OpenAPI אוטומטי.</p>
+              <div class="project-tech">Fastify, TypeScript, Swagger, PocketBase SDK</div>
+            </div>
+          </section>
+
+          <section class="section">
+            <div class="section-header"><span class="section-number">03</span><span class="section-title">השכלה</span></div>
+            <div class="education-item">
+              <div><div class="education-degree">הכשרת פיתוח Web Full-Stack</div><div class="education-school">WebSchool — צרפת</div></div>
+              <span class="education-date">2019</span>
+            </div>
+          </section>
+        </div>
+
+        <div class="right-column">
+          <section class="section contact-section">
+            <div class="section-header"><span class="section-number">04</span><span class="section-title">יצירת קשר</span></div>
+            <div class="contact-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><span>ichaiwizm@gmail.com</span></div>
+            <div class="contact-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>ירושלים, ישראל</span></div>
+            <div class="contact-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg><a href="https://github.com/ichaiwizm">github.com/ichaiwizm</a></div>
+            <div class="contact-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg><a href="https://www.linkedin.com/in/icha%C3%AF-wizman-892478323/">LinkedIn</a></div>
+            <div class="contact-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><a href="https://me.vpsdashboard.space">me.vpsdashboard.space</a></div>
+          </section>
+
+          <section class="section">
+            <div class="section-header"><span class="section-number">05</span><span class="section-title">כישורים</span></div>
+            <div class="skill-category"><div class="skill-category-title">מערכות AI</div><div class="skill-list">אורקסטרציה מרובת-סוכנים, DAGs של סוכנים (LangGraph), הנדסת prompts, RAG pipelines, eval &amp; observability ל-LLM, כלי פיתוח מבוססי-AI (Claude Code, Claude Agent SDK)</div></div>
+            <div class="skill-category"><div class="skill-category-title">שפות תכנות</div><div class="skill-list">Python, TypeScript, JavaScript, PHP</div></div>
+            <div class="skill-category"><div class="skill-category-title">Frontend</div><div class="skill-list">React, Next.js, Vite, Flutter, Tailwind CSS</div></div>
+            <div class="skill-category"><div class="skill-category-title">Backend</div><div class="skill-list">FastAPI, Node.js, Fastify, Laravel, REST APIs, SSE</div></div>
+            <div class="skill-category"><div class="skill-category-title">תשתית ונתונים</div><div class="skill-list">Docker, Proxmox, PocketBase, Redis, BullMQ, PostgreSQL, SQLite</div></div>
+            <div class="skill-category"><div class="skill-category-title">נוסף</div><div class="skill-list">Playwright, Electron, WebRTC, VoIP/Asterisk, Google Workspace</div></div>
+          </section>
+
+          <section class="section">
+            <div class="section-header"><span class="section-number">06</span><span class="section-title">שפות</span></div>
+            <div class="language-item"><span>צרפתית</span><span class="language-level">שפת אם</span></div>
+            <div class="language-item"><span>אנגלית</span><span class="language-level">שוטפת</span></div>
+            <div class="language-item"><span>עברית</span><span class="language-level">בסיסית</span></div>
+          </section>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span class="footer-left">פנוי להזדמנות כמיישם AI / מהנדס תוכנה</span>
+        <span class="ltr">me.vpsdashboard.space</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
